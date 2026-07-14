@@ -1,0 +1,7 @@
+method,key_parameter,value,note
+Q-learning,bins,"[4, 6, 10, 10]",tabular discretization
+Q-learning,alpha/gamma,0.1/0.99,q_shaped reference
+DQN,network,4-128-128-2,ReLU hidden layers
+DQN,optimizer/loss,AdamW/SmoothL1,pre-registered parameters
+Quantized LQR,K,"[-3.61264698, -6.5591744, -68.49096996, -14.09735162]","u=-Kx, then binary action"
+Random baseline,action_rng_seeds,"[0, 1, 2, 3, 4]",independent action RNG

@@ -1,0 +1,11 @@
+audit_status= passed
+audit_source_manifest_sha256= 830a437d5b9e72a7b7b9e306a8ba516eef24fd9feaddb87ed7ba8d0f505b70b5
+current_source_manifest_sha256= 830a437d5b9e72a7b7b9e306a8ba516eef24fd9feaddb87ed7ba8d0f505b70b5
+figure_count= 8
+figure_ids= ['F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8']
+media_subjects= ['q_shaped', 'dqn_shaped', 'random_baseline', 'quantized_lqr']
+media_files= 8
+visual_artifacts_checked= 16
+t4_rows= 10
+t4_columns= ['config_id', 'algorithm', 'reward_mode', 'statistical_unit', 'unit_count', 'source_rows', 'episode_length_mean', 'episode_length_std_across_units', 'episode_length_within_unit_std_mean', 'episode_length_median_mean', 'raw_return_mean', 'raw_return_std_across_units', 'raw_return_within_unit_std_mean', 'raw_return_median_mean', 'success_rate_mean', 'success_rate_std_across_units', 'x_rms_mean', 'theta_rms_mean', 'max_abs_x_mean', 'max_abs_theta_mean', 'action_switch_rate_mean', 'aulc_mean', 'aulc_std_across_seeds', 'table_note']
+ARTIFACT_AUDIT_OK

@@ -1,0 +1,9 @@
+blind_files=40
+blind_rows=4000
+baseline_files=6
+baseline_rows=600
+metadata_periodic=440
+metadata_blind=40
+metadata_baseline=6
+baseline_configs=[('quantized_lqr', 'null'), ('random_baseline', '0'), ('random_baseline', '1'), ('random_baseline', '2'), ('random_baseline', '3'), ('random_baseline', '4')]
+AUDIT_OK

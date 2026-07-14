@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "project_state.schema.json",
+  "title": "Mutable project phase and user approval state",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "protocol_revision", "phase", "p01_execution_host",
+    "p02_repository", "last_updated_at_utc", "notes"
+  ],
+  "properties": {
+    "$schema": {"const": "../schemas/project_state.schema.json"},
+    "schema_version": {"const": "1.0.0"},
+    "protocol_revision": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "phase": {
+      "enum": [
+        "framework_ready", "implementation", "benchmark_complete_waiting_p01",
+        "formal_execution_approved", "experiments_complete", "report_candidate_ready",
+        "complete", "complete_without_b3"
+      ]
+    },
+    "p01_execution_host": {"$ref": "#/$defs/p01"},
+    "p02_repository": {"$ref": "#/$defs/p02"},
+    "last_updated_at_utc": {"type": ["string", "null"], "format": "date-time"},
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "phase": {
+            "enum": [
+              "formal_execution_approved", "experiments_complete",
+              "report_candidate_ready", "complete", "complete_without_b3"
+            ]
+          }
+        }
+      },
+      "then": {"properties": {"p01_execution_host": {"properties": {"status": {"const": "approved"}}}}}
+    },
+    {
+      "if": {"properties": {"phase": {"const": "complete"}}},
+      "then": {"properties": {"p02_repository": {"properties": {"status": {"const": "approved"}}}}}
+    },
+    {
+      "if": {"properties": {"phase": {"const": "complete_without_b3"}}},
+      "then": {"properties": {"p02_repository": {"properties": {"status": {"const": "waived"}}}}}
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "p01": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status", "selected_host", "benchmark_summary_path",
+        "hardware_fingerprint_sha256", "approved_by", "approved_at_utc"
+      ],
+      "properties": {
+        "status": {"enum": ["pending", "approved"]},
+        "selected_host": {"type": ["string", "null"], "enum": ["local", "server", null]},
+        "benchmark_summary_path": {"type": ["string", "null"], "pattern": "^results/summary/.+\\.json$"},
+        "hardware_fingerprint_sha256": {"oneOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]},
+        "approved_by": {"type": ["string", "null"], "minLength": 1},
+        "approved_at_utc": {"type": ["string", "null"], "format": "date-time"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "approved"}}},
+          "then": {
+            "properties": {
+              "selected_host": {"enum": ["local", "server"]},
+              "benchmark_summary_path": {"type": "string", "pattern": "^results/summary/.+\\.json$"},
+              "hardware_fingerprint_sha256": {"$ref": "#/$defs/sha256"},
+              "approved_by": {"type": "string", "minLength": 1},
+              "approved_at_utc": {"type": "string", "format": "date-time"}
+            }
+          },
+          "else": {
+            "properties": {
+              "selected_host": {"const": null},
+              "benchmark_summary_path": {"const": null},
+              "hardware_fingerprint_sha256": {"const": null},
+              "approved_by": {"const": null},
+              "approved_at_utc": {"const": null}
+            }
+          }
+        }
+      ]
+    },
+    "p02": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "repository_url", "repository_commit", "approved_by", "approved_at_utc"],
+      "properties": {
+        "status": {"enum": ["pending", "approved", "waived"]},
+        "repository_url": {"type": ["string", "null"], "pattern": "^https://"},
+        "repository_commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{7,64}$"},
+        "approved_by": {"type": ["string", "null"], "minLength": 1},
+        "approved_at_utc": {"type": ["string", "null"], "format": "date-time"}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "approved"}}},
+          "then": {
+            "properties": {
+              "repository_url": {"type": "string", "pattern": "^https://"},
+              "repository_commit": {"type": "string", "pattern": "^[0-9a-f]{7,64}$"},
+              "approved_by": {"type": "string", "minLength": 1},
+              "approved_at_utc": {"type": "string", "format": "date-time"}
+            }
+          },
+          "else": {
+            "properties": {
+              "repository_url": {"const": null},
+              "repository_commit": {"const": null}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"status": {"const": "pending"}}},
+          "then": {
+            "properties": {
+              "approved_by": {"const": null},
+              "approved_at_utc": {"const": null}
+            }
+          },
+          "else": {
+            "properties": {
+              "approved_by": {"type": "string", "minLength": 1},
+              "approved_at_utc": {"type": "string", "format": "date-time"}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

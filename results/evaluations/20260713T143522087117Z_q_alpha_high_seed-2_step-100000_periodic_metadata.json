@@ -1,0 +1,114 @@
+{
+  "algorithm": "q_learning",
+  "algorithm_params": {
+    "alpha": 0.2,
+    "bins": [
+      4,
+      6,
+      10,
+      10
+    ],
+    "bounds": [
+      [
+        -2.4,
+        2.4
+      ],
+      [
+        -3.0,
+        3.0
+      ],
+      [
+        -0.20943951023931953,
+        0.20943951023931953
+      ],
+      [
+        -3.5,
+        3.5
+      ]
+    ],
+    "discretization": "equal_width_clip_floor",
+    "epsilon_decay_steps": 80000,
+    "epsilon_end": 0.05,
+    "epsilon_schedule": "linear_by_global_step",
+    "epsilon_start": 1.0,
+    "gamma": 0.99,
+    "greedy_tie_breaking": "controller_rng_uniform_among_maxima",
+    "q_initialization": "zeros",
+    "state_order": [
+      "x",
+      "x_dot",
+      "theta",
+      "theta_dot"
+    ]
+  },
+  "checkpoint_step": 100000,
+  "command": [
+    "evaluate_checkpoints",
+    "periodic",
+    "q_alpha_high",
+    "2",
+    "100000"
+  ],
+  "config_id": "q_alpha_high",
+  "ended_at_utc": "2026-07-13T14:35:22.281862Z",
+  "environment": {
+    "action_force": {
+      "0": -10.0,
+      "1": 10.0
+    },
+    "id": "CartPole-v1",
+    "library": "gymnasium",
+    "library_version": "1.3.0",
+    "max_episode_steps": 500,
+    "physics": {
+      "force_magnitude": 10.0,
+      "gravity": 9.8,
+      "kinematics_integrator": "euler",
+      "length_half_pole": 0.5,
+      "mass_cart": 1.0,
+      "mass_pole": 0.1,
+      "time_step": 0.02
+    },
+    "theta_termination_abs_radians": 0.20943951023931953,
+    "x_termination_abs": 2.4
+  },
+  "exit_code": 0,
+  "formal": true,
+  "platform": {
+    "architecture": "arm64",
+    "cpu": "arm",
+    "device": "cpu",
+    "logical_cores": 8,
+    "memory_bytes": null,
+    "os": "Darwin",
+    "os_version": "24.6.0",
+    "physical_cores": null,
+    "torch_num_threads": 1
+  },
+  "provenance": {
+    "config_sha256": "1885449fabc3a1601eccacd38444031699afcfd16dc4ca1c10270b56f3c380bd",
+    "git_commit": null,
+    "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+    "source_manifest_sha256": "048d33a0432ec3efbf50cb61bfb1b321d49ed449248f51301143aea56e963418"
+  },
+  "reward_mode": "position_angle",
+  "run_id": "20260713T143522087117Z_q_alpha_high_seed-2_step-100000_periodic",
+  "run_kind": "periodic_evaluation",
+  "schema_version": "1.0.0",
+  "software": {
+    "gymnasium": "1.3.0",
+    "imageio": "2.37.3",
+    "matplotlib": "3.11.0",
+    "numpy": "2.4.3",
+    "pygame": "2.6.1",
+    "python": "3.13.5",
+    "scipy": "1.18.0",
+    "torch": "2.13.0"
+  },
+  "source_run_id": "20260713T142202259934Z_q_alpha_high_seed-2",
+  "started_at_utc": "2026-07-13T14:35:22.281208Z",
+  "status": "completed",
+  "supersedes_run_id": null,
+  "train_seed": 2,
+  "train_steps": 100000
+}

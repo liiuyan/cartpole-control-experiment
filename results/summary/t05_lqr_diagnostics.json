@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "created_at_utc": "2026-07-13T13:25:40.771478Z",
+  "config_id": "quantized_lqr",
+  "diagnostics": {
+    "controllability_rank": 4,
+    "dare_residual_frobenius": 9.064195778414336e-13,
+    "closed_loop_spectral_radius": 0.98683385214623,
+    "k_x": -3.612646975733491,
+    "k_x_dot": -6.559174401857024,
+    "k_theta": -68.49096995998254,
+    "k_theta_dot": -14.097351616785884
+  },
+  "reference_gain": [
+    -3.61264698,
+    -6.5591744,
+    -68.49096996,
+    -14.09735162
+  ],
+  "action_zero_rule": "u >= 0 maps to action 1"
+}

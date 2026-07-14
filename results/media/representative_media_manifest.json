@@ -1,0 +1,120 @@
+{
+  "created_at_utc": "2026-07-14T15:38:59.683273Z",
+  "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+  "media_files": [
+    {
+      "config_id": "dqn_shaped",
+      "frame_count": 501,
+      "kind": "gif",
+      "path": "media/dqn_shaped_representative.gif",
+      "sha256": "7689a10c1762c668725d039eb6b01aea89da69eb174b1ca394c41b431469b321"
+    },
+    {
+      "config_id": "dqn_shaped",
+      "frame_indices": [
+        0,
+        250,
+        500
+      ],
+      "kind": "keyframes",
+      "path": "media/dqn_shaped_keyframes.png",
+      "sha256": "7c9ccf33089ffa21d1405b6d50246dd1124bf17011676b24390a334b17d60cb5"
+    },
+    {
+      "config_id": "q_shaped",
+      "frame_count": 501,
+      "kind": "gif",
+      "path": "media/q_shaped_representative.gif",
+      "sha256": "c837e234d31d82a267bf87f7b1b072fca66466ebe63e32323042f10d48097e3e"
+    },
+    {
+      "config_id": "q_shaped",
+      "frame_indices": [
+        0,
+        250,
+        500
+      ],
+      "kind": "keyframes",
+      "path": "media/q_shaped_keyframes.png",
+      "sha256": "08412b4278a5814715bf425f3a33ded309143fda19f8c4cbb53db443227a8e83"
+    },
+    {
+      "config_id": "quantized_lqr",
+      "frame_count": 501,
+      "kind": "gif",
+      "path": "media/quantized_lqr_representative.gif",
+      "sha256": "d37569cff00340d8a9f56b8db7521f7d1bfd3df7afdbbb655e8893e884b04ca6"
+    },
+    {
+      "config_id": "quantized_lqr",
+      "frame_indices": [
+        0,
+        250,
+        500
+      ],
+      "kind": "keyframes",
+      "path": "media/quantized_lqr_keyframes.png",
+      "sha256": "f9cec2d14cc6eed30c12b70d3d83f7dfe48bc431a79cdb008330e30fb8a264fa"
+    },
+    {
+      "config_id": "random_baseline",
+      "frame_count": 20,
+      "kind": "gif",
+      "path": "media/random_baseline_representative.gif",
+      "sha256": "d7d7466d058c063e044f0526c847e85b8625cc9bdfd15f34c111ec7cf904aeee"
+    },
+    {
+      "config_id": "random_baseline",
+      "frame_indices": [
+        0,
+        10,
+        19
+      ],
+      "kind": "keyframes",
+      "path": "media/random_baseline_keyframes.png",
+      "sha256": "f05e6a2a6ba70cedaeb1a9649e3f9e66436a9c9b955b2ee7d5bf531d97fe5b83"
+    }
+  ],
+  "representative_eval_seed": 20000,
+  "schema_version": "1.0.0",
+  "subjects": [
+    {
+      "algorithm": "q_learning",
+      "checkpoint_step": 100000,
+      "config_id": "q_shaped",
+      "run_id": "20260714T153859586138Z_q_shaped_seed-0_step-100000_representative",
+      "source_run_id": "20260713T142101305442Z_q_shaped_seed-0",
+      "train_seed": 0,
+      "trajectory_steps": 500
+    },
+    {
+      "algorithm": "dqn",
+      "checkpoint_step": 100000,
+      "config_id": "dqn_shaped",
+      "run_id": "20260714T153859622752Z_dqn_shaped_seed-0_step-100000_representative",
+      "source_run_id": "20260713T142916702757Z_dqn_shaped_seed-0",
+      "train_seed": 0,
+      "trajectory_steps": 500
+    },
+    {
+      "algorithm": "random",
+      "checkpoint_step": 0,
+      "config_id": "random_baseline",
+      "run_id": "20260714T153859650808Z_random_baseline_seed-0_step-000000_representative",
+      "source_run_id": null,
+      "train_seed": 0,
+      "trajectory_steps": 19
+    },
+    {
+      "algorithm": "lqr",
+      "checkpoint_step": 0,
+      "config_id": "quantized_lqr",
+      "run_id": "20260714T153859651350Z_quantized_lqr_seed-none_step-000000_representative",
+      "source_run_id": null,
+      "train_seed": null,
+      "trajectory_steps": 500
+    }
+  ],
+  "trajectory_csv": "evaluations/representative_trajectories.csv",
+  "updated_at_utc": "2026-07-14T15:39:17.767807Z"
+}

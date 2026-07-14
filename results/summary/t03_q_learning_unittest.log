@@ -1,0 +1,18 @@
+test_internal_boundaries_map_to_right_bin (tests.test_q_learning.DiscretizationTests.test_internal_boundaries_map_to_right_bin) ... ok
+test_low_and_high_endpoints (tests.test_q_learning.DiscretizationTests.test_low_and_high_endpoints) ... ok
+test_non_finite_observation_fails (tests.test_q_learning.DiscretizationTests.test_non_finite_observation_fails) ... ok
+test_out_of_bounds_values_are_clipped (tests.test_q_learning.DiscretizationTests.test_out_of_bounds_values_are_clipped) ... ok
+test_shape_and_origin_index (tests.test_q_learning.DiscretizationTests.test_shape_and_origin_index) ... ok
+test_act_returns_python_int_and_is_reproducible_for_same_seed (tests.test_q_learning.QLearningControllerTests.test_act_returns_python_int_and_is_reproducible_for_same_seed) ... ok
+test_load_rejects_parameter_mismatch (tests.test_q_learning.QLearningControllerTests.test_load_rejects_parameter_mismatch) ... ok
+test_q_table_shape_and_epsilon (tests.test_q_learning.QLearningControllerTests.test_q_table_shape_and_epsilon) ... ok
+test_save_and_load_round_trip (tests.test_q_learning.QLearningControllerTests.test_save_and_load_round_trip) ... ok
+test_true_termination_does_not_bootstrap (tests.test_q_learning.QLearningControllerTests.test_true_termination_does_not_bootstrap) ... ok
+test_truncation_still_bootstraps (tests.test_q_learning.QLearningControllerTests.test_truncation_still_bootstraps) ... ok
+test_linear_epsilon_endpoints (tests.test_q_learning.ScheduleAndUpdateTests.test_linear_epsilon_endpoints) ... ok
+test_td_update_alpha_boundaries (tests.test_q_learning.ScheduleAndUpdateTests.test_td_update_alpha_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.049s
+
+OK

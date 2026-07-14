@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "experiment_matrix.schema.json",
+  "title": "CartPole preregistered experiment matrix",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "environment", "execution", "reward_modes", "configs", "baselines"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "schema_version": {"const": "1.0.0"},
+    "environment": {"$ref": "#/$defs/environment"},
+    "execution": {"$ref": "#/$defs/execution"},
+    "reward_modes": {"$ref": "#/$defs/rewardModes"},
+    "configs": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {"$ref": "experiment_config.schema.json"}
+    },
+    "baselines": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"oneOf": [{"$ref": "#/$defs/randomBaseline"}, {"$ref": "#/$defs/lqrBaseline"}]}
+    }
+  },
+  "$defs": {
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "library", "library_version", "max_episode_steps", "x_termination_abs",
+        "theta_termination_abs_radians", "action_force", "physics"
+      ],
+      "properties": {
+        "id": {"const": "CartPole-v1"},
+        "library": {"const": "gymnasium"},
+        "library_version": {"const": "1.3.0"},
+        "max_episode_steps": {"const": 500},
+        "x_termination_abs": {"const": 2.4},
+        "theta_termination_abs_radians": {"const": 0.20943951023931953},
+        "action_force": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["0", "1"],
+          "properties": {"0": {"const": -10.0}, "1": {"const": 10.0}}
+        },
+        "physics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gravity", "mass_cart", "mass_pole", "length_half_pole",
+            "force_magnitude", "time_step", "kinematics_integrator"
+          ],
+          "properties": {
+            "gravity": {"const": 9.8},
+            "mass_cart": {"const": 1.0},
+            "mass_pole": {"const": 0.1},
+            "length_half_pole": {"const": 0.5},
+            "force_magnitude": {"const": 10.0},
+            "time_step": {"const": 0.02},
+            "kinematics_integrator": {"const": "euler"}
+          }
+        }
+      }
+    },
+    "execution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "train_steps", "train_seeds", "checkpoint_steps", "periodic_eval_seeds",
+        "final_eval_seed_start", "final_eval_seed_end", "representative_train_seed",
+        "representative_eval_seed", "device", "torch_num_threads", "early_stopping"
+      ],
+      "properties": {
+        "train_steps": {"const": 100000},
+        "train_seeds": {"const": [0, 1, 2, 3, 4]},
+        "checkpoint_steps": {"const": [0, 10000, 20000, 30000, 40000, 50000, 60000, 70000, 80000, 90000, 100000]},
+        "periodic_eval_seeds": {"const": [10000, 10001, 10002, 10003, 10004, 10005, 10006, 10007, 10008, 10009, 10010, 10011, 10012, 10013, 10014, 10015, 10016, 10017, 10018, 10019]},
+        "final_eval_seed_start": {"const": 20000},
+        "final_eval_seed_end": {"const": 20099},
+        "representative_train_seed": {"const": 0},
+        "representative_eval_seed": {"const": 20000},
+        "device": {"const": "cpu"},
+        "torch_num_threads": {"const": 1},
+        "early_stopping": {"const": false}
+      }
+    },
+    "rewardModes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["native", "position_angle"],
+      "properties": {
+        "native": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["description", "source"],
+          "properties": {
+            "description": {"type": "string", "minLength": 1},
+            "source": {"const": "raw_reward"}
+          }
+        },
+        "position_angle": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "description", "state_source", "terminated_reward", "terminated_override_only",
+            "truncated_uses_nonterminal_formula", "x_weight", "theta_weight", "base_reward",
+            "x_normalization", "theta_normalization_radians", "clip_normalized_values"
+          ],
+          "properties": {
+            "description": {"type": "string", "minLength": 1},
+            "state_source": {"const": "next_observation"},
+            "terminated_reward": {"const": -1.0},
+            "terminated_override_only": {"const": true},
+            "truncated_uses_nonterminal_formula": {"const": true},
+            "x_weight": {"const": 0.5},
+            "theta_weight": {"const": 0.5},
+            "base_reward": {"const": 1.0},
+            "x_normalization": {"const": 2.4},
+            "theta_normalization_radians": {"const": 0.20943951023931953},
+            "clip_normalized_values": {"const": true}
+          }
+        }
+      }
+    },
+    "randomBaseline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["config_id", "algorithm", "reward_mode", "action_rng_seeds"],
+      "properties": {
+        "config_id": {"const": "random_baseline"},
+        "algorithm": {"const": "random"},
+        "reward_mode": {"const": "native"},
+        "action_rng_seeds": {"const": [0, 1, 2, 3, 4]}
+      }
+    },
+    "lqrBaseline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["config_id", "algorithm", "reward_mode", "algorithm_params"],
+      "properties": {
+        "config_id": {"const": "quantized_lqr"},
+        "algorithm": {"const": "lqr"},
+        "reward_mode": {"const": "native"},
+        "algorithm_params": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state_order", "linearization_point", "discretization", "time_step", "dare_solver",
+            "q_diagonal", "r_diagonal", "action_mapping", "required_controllability_rank",
+            "dare_residual_frobenius_max", "reference_gain", "reference_gain_absolute_tolerance"
+          ],
+          "properties": {
+            "state_order": {"const": ["x", "x_dot", "theta", "theta_dot"]},
+            "linearization_point": {"const": [0.0, 0.0, 0.0, 0.0]},
+            "discretization": {"const": "forward_euler"},
+            "time_step": {"const": 0.02},
+            "dare_solver": {"const": "scipy.linalg.solve_discrete_are"},
+            "q_diagonal": {"const": [0.1736111111111111, 0.0, 22.797266319526, 0.0]},
+            "r_diagonal": {"const": [0.01]},
+            "action_mapping": {"const": "int((-K @ state) >= 0)"},
+            "required_controllability_rank": {"const": 4},
+            "dare_residual_frobenius_max": {"const": 1e-08},
+            "reference_gain": {"const": [-3.61264698, -6.5591744, -68.49096996, -14.09735162]},
+            "reference_gain_absolute_tolerance": {"const": 1e-06}
+          }
+        }
+      }
+    }
+  }
+}

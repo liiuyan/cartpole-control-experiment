@@ -1,0 +1,4 @@
+benchmark summary schema validation: ok
+copied_summary=/Users/lihouyan/Documents/AI赋能自动控制原理/cartpole_experiment/results/summary/benchmark_local.json
+temporary_output_root=/tmp/cartpole-benchmark-vAVvA1
+hardware_fingerprint=8aea9db5eea7523da3276016c7048486b6887d89cc6acc5dd7dc8b9724075db0

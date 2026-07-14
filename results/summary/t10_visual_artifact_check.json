@@ -1,0 +1,154 @@
+{
+  "checked_artifacts": [
+    {
+      "path": "results/figures/F1_cartpole_schematic.png",
+      "pixel_variance": 1101.9788818359375,
+      "shape": [
+        845,
+        1906,
+        4
+      ]
+    },
+    {
+      "path": "results/figures/F2_learning_curve_shaped.png",
+      "pixel_variance": 1434.0101318359375,
+      "shape": [
+        1165,
+        1796,
+        4
+      ]
+    },
+    {
+      "path": "results/figures/F3_reward_ablation.png",
+      "pixel_variance": 6590.24072265625,
+      "shape": [
+        1195,
+        1936,
+        4
+      ]
+    },
+    {
+      "path": "results/figures/F4_q_alpha_sensitivity.png",
+      "pixel_variance": 1283.8416748046875,
+      "shape": [
+        1202,
+        2161,
+        4
+      ]
+    },
+    {
+      "path": "results/figures/F5_q_epsilon_sensitivity.png",
+      "pixel_variance": 1399.60791015625,
+      "shape": [
+        1213,
+        2176,
+        4
+      ]
+    },
+    {
+      "path": "results/figures/F6_final_performance.png",
+      "pixel_variance": 4661.85986328125,
+      "shape": [
+        1219,
+        2033,
+        4
+      ]
+    },
+    {
+      "path": "results/figures/F7_representative_keyframes.png",
+      "pixel_variance": 675.2373046875,
+      "shape": [
+        2356,
+        1507,
+        4
+      ]
+    },
+    {
+      "path": "results/figures/F8_representative_trajectories.png",
+      "pixel_variance": 4994.34814453125,
+      "shape": [
+        1858,
+        2119,
+        4
+      ]
+    },
+    {
+      "path": "results/media/dqn_shaped_keyframes.png",
+      "pixel_variance": 617.2734375,
+      "shape": [
+        367,
+        1202,
+        4
+      ]
+    },
+    {
+      "path": "results/media/q_shaped_keyframes.png",
+      "pixel_variance": 588.136962890625,
+      "shape": [
+        367,
+        1202,
+        4
+      ]
+    },
+    {
+      "path": "results/media/quantized_lqr_keyframes.png",
+      "pixel_variance": 629.06640625,
+      "shape": [
+        367,
+        1202,
+        4
+      ]
+    },
+    {
+      "path": "results/media/random_baseline_keyframes.png",
+      "pixel_variance": 629.5025634765625,
+      "shape": [
+        367,
+        1202,
+        4
+      ]
+    },
+    {
+      "first_frame_pixel_variance": 598.4407958984375,
+      "first_frame_shape": [
+        400,
+        600,
+        3
+      ],
+      "frame_count": 243,
+      "path": "results/media/dqn_shaped_representative.gif"
+    },
+    {
+      "first_frame_pixel_variance": 598.4407958984375,
+      "first_frame_shape": [
+        400,
+        600,
+        3
+      ],
+      "frame_count": 282,
+      "path": "results/media/q_shaped_representative.gif"
+    },
+    {
+      "first_frame_pixel_variance": 598.4407958984375,
+      "first_frame_shape": [
+        400,
+        600,
+        3
+      ],
+      "frame_count": 196,
+      "path": "results/media/quantized_lqr_representative.gif"
+    },
+    {
+      "first_frame_pixel_variance": 598.4407958984375,
+      "first_frame_shape": [
+        400,
+        600,
+        3
+      ],
+      "frame_count": 18,
+      "path": "results/media/random_baseline_representative.gif"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "source_manifest_sha256": "830a437d5b9e72a7b7b9e306a8ba516eef24fd9feaddb87ed7ba8d0f505b70b5"
+}

@@ -1,0 +1,18 @@
+test_act_uses_lowest_index_for_greedy_tie (tests.test_dqn.DQNControllerTests.test_act_uses_lowest_index_for_greedy_tie) ... ok
+test_initial_target_matches_policy_and_has_no_grad (tests.test_dqn.DQNControllerTests.test_initial_target_matches_policy_and_has_no_grad) ... ok
+test_load_rejects_parameter_mismatch (tests.test_dqn.DQNControllerTests.test_load_rejects_parameter_mismatch) ... ok
+test_non_finite_observation_fails (tests.test_dqn.DQNControllerTests.test_non_finite_observation_fails) ... ok
+test_optimization_starts_at_128th_transition (tests.test_dqn.DQNControllerTests.test_optimization_starts_at_128th_transition) ... ok
+test_save_and_load_round_trip (tests.test_dqn.DQNControllerTests.test_save_and_load_round_trip) ... ok
+test_soft_update_formula (tests.test_dqn.DQNControllerTests.test_soft_update_formula) ... ok
+test_truncated_transition_keeps_bootstrap_path (tests.test_dqn.DQNControllerTests.test_truncated_transition_keeps_bootstrap_path) ... ok
+test_bellman_target_masks_only_terminated (tests.test_dqn.DQNNetworkTests.test_bellman_target_masks_only_terminated) ... ok
+test_epsilon_formula (tests.test_dqn.DQNNetworkTests.test_epsilon_formula) ... ok
+test_expected_optimizer_step_count (tests.test_dqn.DQNNetworkTests.test_expected_optimizer_step_count) ... ok
+test_network_shape_and_layers (tests.test_dqn.DQNNetworkTests.test_network_shape_and_layers) ... ok
+test_fifo_overwrite_and_sampling_without_replacement (tests.test_dqn.ReplayBufferTests.test_fifo_overwrite_and_sampling_without_replacement) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.636s
+
+OK

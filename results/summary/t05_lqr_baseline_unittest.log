@@ -1,0 +1,11 @@
+test_action_quantization_rule (tests.test_lqr_and_baselines.QuantizedLQRTests.test_action_quantization_rule) ... ok
+test_controllability_rank_and_residual_helpers (tests.test_lqr_and_baselines.QuantizedLQRTests.test_controllability_rank_and_residual_helpers) ... ok
+test_dare_gain_and_diagnostics (tests.test_lqr_and_baselines.QuantizedLQRTests.test_dare_gain_and_diagnostics) ... ok
+test_invalid_observation_fails (tests.test_lqr_and_baselines.QuantizedLQRTests.test_invalid_observation_fails) ... ok
+test_invalid_seed_fails (tests.test_lqr_and_baselines.RandomPolicyTests.test_invalid_seed_fails) ... ok
+test_seeded_action_sequence_is_reproducible (tests.test_lqr_and_baselines.RandomPolicyTests.test_seeded_action_sequence_is_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.136s
+
+OK

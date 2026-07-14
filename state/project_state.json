@@ -1,0 +1,38 @@
+{
+  "$schema": "../schemas/project_state.schema.json",
+  "last_updated_at_utc": "2026-07-14T12:07:05.428945Z",
+  "notes": [
+    "T00 passed: source inventory written to results/summary/source_inventory.json; G0 JSON, unittest, CLI config/state checks passed. P01/P02 remain pending.",
+    "T01 passed: isolated venv /tmp/cartpole-24013443-venv created; exact runtime dependencies installed; CartPole-v1 environment adapter and tests added; evidence in results/summary/t01_*. P01/P02 remain pending.",
+    "T02 passed: user-approved jsonschema==4.26.0 dev/QA dependency locked in requirements-dev.txt; reward function, atomic CSV/JSON writers, run metadata helpers and Draft 2020-12 Schema tests added; evidence in results/summary/t02_*. P01/P02 remain pending.",
+    "T03 passed: discrete Q-learning implemented with pre-registered bins, epsilon schedule, terminated-only bootstrap, independent RNG tie-breaking, and save/load checkpoints; evidence in results/summary/t03_*. P01/P02 remain pending.",
+    "T04 passed: DQN implemented with fixed MLP, replay buffer, exponential epsilon schedule, AdamW/SmoothL1 optimization, terminated-only bootstrap, target soft updates, and full checkpoint round-trip; evidence in results/summary/t04_*. P01/P02 remain pending.",
+    "T05 passed: quantized LQR and seeded random baseline implemented; DARE gain, controllability, residual, action quantization, and random action RNG tests passed; evidence in results/summary/t05_*. P01/P02 remain pending.",
+    "T06 passed: unified training runner and CLI train/matrix gates implemented; short temporary runner test verified episode logging, budget cutoff, checkpoint writing, and P01 rejection; full unittest passed; no formal results were written. Evidence in results/summary/t06_*. P01/P02 remain pending.",
+    "T07 passed: evaluation loop, smoke evaluation writer, fixed-seed coverage audit, representative trajectory/media manifest path, baseline evaluation path, and evaluate/media CLI P01 gates implemented; read-only Q/DQN evaluation tests passed. Evidence in results/summary/t07_*. No formal results were written. P01/P02 remain pending.",
+    "T08 benchmark complete: full unittest gate passed; local q_shaped/dqn_shaped train_seed=0 10000-step benchmark ran in temporary output root; schema-valid summary copied to results/summary/benchmark_local.json. Formal raw/evaluations/checkpoints remain empty. Waiting for user P01 local/server decision.",
+    "P01 approved: host=local, benchmark_summary=results/summary/benchmark_local.json, approved_by=李厚言.",
+    "P01 approved: host=local, benchmark_summary=results/summary/benchmark_local.json, approved_by=李厚言.",
+    "T09 passed: formal local matrix completed with 40 training runs, 440 fixed checkpoints, 8800 periodic evaluation rows, 4000 RL blind rows, 500 random baseline rows, and 100 LQR rows; total audit passed and file manifest generated in results/summary/t09_*. P02 remains pending.",
+    "T10 passed: audit_report, T1-T4 summary CSV, F1-F8 PNG/SVG figures, representative media, figure manifest, source manifest, and visual artifact checks generated from real formal results; full unittest passed. Evidence in results/summary/t10_*. P02 remains pending.",
+    "T11 passed: no-repository-URL candidate DOCX generated at workspace root, report input manifest, numeric traceability table, scoring coverage table, and first-pass full-page render QA completed; DOCX has 21 pages and remains waiting for P02. Evidence in results/report/ and results/summary/t11_*. P02 remains pending."
+  ],
+  "p01_execution_host": {
+    "approved_at_utc": "2026-07-13T14:20:10.522826Z",
+    "approved_by": "李厚言",
+    "benchmark_summary_path": "results/summary/benchmark_local.json",
+    "hardware_fingerprint_sha256": "8aea9db5eea7523da3276016c7048486b6887d89cc6acc5dd7dc8b9724075db0",
+    "selected_host": "local",
+    "status": "approved"
+  },
+  "p02_repository": {
+    "approved_at_utc": null,
+    "approved_by": null,
+    "repository_commit": null,
+    "repository_url": null,
+    "status": "pending"
+  },
+  "phase": "report_candidate_ready",
+  "protocol_revision": "1.0.0",
+  "schema_version": "1.0.0"
+}

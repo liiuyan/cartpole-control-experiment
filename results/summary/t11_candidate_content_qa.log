@@ -1,0 +1,7 @@
+docx_sha256= 4f681d6d075ba3953087cc8ad1084054ff1947f092168fa9c034c1eb012e3ee5
+template_sha256= 5d63984ba4a891092bee8defb00cb29f63a24350a4a6e5f82b1087b14aef6dfa
+page_count= 21
+drawing_count= 8
+errors= []
+warnings= ['T11 render uses temporary fontconfig to expose Songti SC/Heiti SC and Noto fallback to LibreOffice/Poppler.']
+T11_CONTENT_QA_OK

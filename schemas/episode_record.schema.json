@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "episode_record.schema.json",
+  "title": "Training episode record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "run_id", "config_id", "algorithm", "reward_mode", "train_seed",
+    "episode_index", "global_step_start", "global_step_end", "episode_length", "raw_return",
+    "train_return", "terminated", "truncated", "termination_reason", "epsilon", "alpha",
+    "mean_loss", "wall_time_seconds", "x_rms", "theta_rms", "max_abs_x",
+    "max_abs_theta", "action_switch_rate"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "run_id": {"type": "string", "minLength": 1},
+    "config_id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "algorithm": {"enum": ["q_learning", "dqn"]},
+    "reward_mode": {"enum": ["native", "position_angle"]},
+    "train_seed": {"enum": [0, 1, 2, 3, 4]},
+    "episode_index": {"type": "integer", "minimum": 0},
+    "global_step_start": {"type": "integer", "minimum": 0, "maximum": 99999},
+    "global_step_end": {"type": "integer", "minimum": 1, "maximum": 100000},
+    "episode_length": {"type": "integer", "minimum": 1, "maximum": 500},
+    "raw_return": {"type": "number", "minimum": 1, "maximum": 500},
+    "train_return": {"type": "number"},
+    "terminated": {"type": "boolean"},
+    "truncated": {"type": "boolean"},
+    "termination_reason": {"enum": ["x_limit", "theta_limit", "time_limit", "budget_cutoff", "unknown"]},
+    "epsilon": {"type": "number", "minimum": 0, "maximum": 1},
+    "alpha": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "mean_loss": {"type": ["number", "null"], "minimum": 0},
+    "wall_time_seconds": {"type": "number", "minimum": 0},
+    "x_rms": {"type": "number", "minimum": 0},
+    "theta_rms": {"type": "number", "minimum": 0},
+    "max_abs_x": {"type": "number", "minimum": 0},
+    "max_abs_theta": {"type": "number", "minimum": 0},
+    "action_switch_rate": {"type": "number", "minimum": 0, "maximum": 1}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"algorithm": {"const": "q_learning"}}},
+      "then": {
+        "oneOf": [
+          {"properties": {"config_id": {"const": "q_native"}, "reward_mode": {"const": "native"}}},
+          {"properties": {"config_id": {"enum": ["q_shaped", "q_alpha_low", "q_alpha_high", "q_epsilon_fast", "q_epsilon_slow"]}, "reward_mode": {"const": "position_angle"}}}
+        ]
+      }
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "dqn"}}},
+      "then": {
+        "oneOf": [
+          {"properties": {"config_id": {"const": "dqn_native"}, "reward_mode": {"const": "native"}}},
+          {"properties": {"config_id": {"const": "dqn_shaped"}, "reward_mode": {"const": "position_angle"}}}
+        ]
+      }
+    },
+    {
+      "anyOf": [
+        {"properties": {"terminated": {"const": true}}},
+        {"properties": {"truncated": {"const": true}}}
+      ]
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "q_learning"}}},
+      "then": {
+        "properties": {
+          "alpha": {"type": "number", "minimum": 0, "maximum": 1},
+          "mean_loss": {"const": null}
+        }
+      },
+      "else": {"properties": {"alpha": {"const": null}}}
+    },
+    {
+      "if": {"properties": {"termination_reason": {"const": "budget_cutoff"}}},
+      "then": {"properties": {"terminated": {"const": false}, "truncated": {"const": true}}}
+    },
+    {
+      "if": {"properties": {"termination_reason": {"const": "time_limit"}}},
+      "then": {
+        "properties": {
+          "episode_length": {"const": 500},
+          "terminated": {"const": false},
+          "truncated": {"const": true}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"termination_reason": {"enum": ["x_limit", "theta_limit"]}}},
+      "then": {"properties": {"terminated": {"const": true}}}
+    }
+  ]
+}

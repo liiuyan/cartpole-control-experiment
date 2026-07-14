@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trajectory_step_record.schema.json",
+  "title": "Representative evaluation trajectory step",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "run_id", "config_id", "algorithm", "reward_mode", "train_seed",
+    "checkpoint_step", "eval_seed", "episode_index", "step_index", "x", "x_dot",
+    "theta", "theta_dot", "action", "raw_reward", "next_x", "next_x_dot",
+    "next_theta", "next_theta_dot", "terminated", "truncated"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "run_id": {"type": "string", "minLength": 1},
+    "config_id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "algorithm": {"enum": ["q_learning", "dqn", "lqr", "random"]},
+    "reward_mode": {"enum": ["native", "position_angle"]},
+    "train_seed": {"type": ["integer", "null"], "minimum": 0},
+    "checkpoint_step": {"enum": [0, 100000]},
+    "eval_seed": {"const": 20000},
+    "episode_index": {"const": 0},
+    "step_index": {"type": "integer", "minimum": 0, "maximum": 499},
+    "x": {"type": "number"},
+    "x_dot": {"type": "number"},
+    "theta": {"type": "number"},
+    "theta_dot": {"type": "number"},
+    "action": {"enum": [0, 1]},
+    "raw_reward": {"const": 1.0},
+    "next_x": {"type": "number"},
+    "next_x_dot": {"type": "number"},
+    "next_theta": {"type": "number"},
+    "next_theta_dot": {"type": "number"},
+    "terminated": {"type": "boolean"},
+    "truncated": {"type": "boolean"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"algorithm": {"const": "q_learning"}}},
+      "then": {"properties": {"config_id": {"const": "q_shaped"}, "train_seed": {"const": 0}, "checkpoint_step": {"const": 100000}, "reward_mode": {"const": "position_angle"}}}
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "dqn"}}},
+      "then": {"properties": {"config_id": {"const": "dqn_shaped"}, "train_seed": {"const": 0}, "checkpoint_step": {"const": 100000}, "reward_mode": {"const": "position_angle"}}}
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "random"}}},
+      "then": {"properties": {"config_id": {"const": "random_baseline"}, "train_seed": {"const": 0}, "checkpoint_step": {"const": 0}, "reward_mode": {"const": "native"}}}
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "lqr"}}},
+      "then": {"properties": {"config_id": {"const": "quantized_lqr"}, "train_seed": {"const": null}, "checkpoint_step": {"const": 0}, "reward_mode": {"const": "native"}}}
+    }
+  ]
+}

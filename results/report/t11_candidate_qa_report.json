@@ -1,0 +1,225 @@
+{
+  "docx_path": "/Users/lihouyan/Documents/AI赋能自动控制原理/任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx",
+  "docx_sha256": "4f681d6d075ba3953087cc8ad1084054ff1947f092168fa9c034c1eb012e3ee5",
+  "drawing_count": 8,
+  "errors": [],
+  "fontconfig_file": "/tmp/cartpole_t11_docx/fonts/fonts.conf",
+  "page_checks": [
+    {
+      "page": "page-1.png",
+      "pixel_variance": 1090.425048828125,
+      "sha256": "a980d2cfdeb9b9df068f92f36ac7e360acf3d1bda0657b9b99e7e458fd1d4249",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-2.png",
+      "pixel_variance": 865.8388061523438,
+      "sha256": "da111614eb077a06c50e38bb0d321b4daf635d13ad92522b1b4b1b1e0c64c5cd",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-3.png",
+      "pixel_variance": 942.505126953125,
+      "sha256": "33536bb55de050344ae6e5528ef37fb3753f65e4cbae0c433dea809d91c1c025",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-4.png",
+      "pixel_variance": 129.56578063964844,
+      "sha256": "e767ee30dd61c7925ea8ccefa20f37fe14e5da043a13ed6827a3100a03edea53",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-5.png",
+      "pixel_variance": 1008.68896484375,
+      "sha256": "b0f57de3e6d27a305f698262bbb23cf376dec135845be1372bc8a993f2f10f96",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-6.png",
+      "pixel_variance": 1011.93310546875,
+      "sha256": "0fdb3b58347067925ab13514e63779090b782ee64b536a4c84d94a21c3c74bbb",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-7.png",
+      "pixel_variance": 678.5302124023438,
+      "sha256": "b812dd05d9adbc2fa490cd1f98c3b8fa4cd3bf3d3c6a5d32269c72e34c1c38e4",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-8.png",
+      "pixel_variance": 850.5343627929688,
+      "sha256": "f9de1a1600e7fb63bb56f8fdf4182206913e910450225bf4e04aec2f21c54482",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-9.png",
+      "pixel_variance": 758.6021118164062,
+      "sha256": "bc5e6414aa6416926e589e054de7b8642477ca0f20de5ec833ed09f1e79d88b1",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-10.png",
+      "pixel_variance": 2397.123291015625,
+      "sha256": "11bfd1fbedb8c6ddf677bcb67abc690dee82afb7ccb46a430e3b8047c58c3554",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-11.png",
+      "pixel_variance": 1642.78857421875,
+      "sha256": "449ab81e12cc492db5fa8e00d9d578f569bfccc10ef1e3170a6b6d7c3e7b4c92",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-12.png",
+      "pixel_variance": 518.1011352539062,
+      "sha256": "74d5233874a51305b3168892e78ba649dce5dcb550ecf27791e6eab846d355e2",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-13.png",
+      "pixel_variance": 2326.4619140625,
+      "sha256": "a7ee53d2f0288af1a32b3ea5868cb17e2a02c213f0305fde8a4c00ed26442910",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-14.png",
+      "pixel_variance": 834.4336547851562,
+      "sha256": "c8d0fdd455b0f2082680896e5b9d67eb9b0a6ab65e6be5cd4da42d3ba994c635",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-15.png",
+      "pixel_variance": 934.0986328125,
+      "sha256": "b35d27191556f793a566647990d6ffde1c9a3b550f34b1ddff29e6e1a41db12a",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-16.png",
+      "pixel_variance": 629.9172973632812,
+      "sha256": "8c5ce53907c296762c508599eeec3efe4c91ffd21d1d94b25bd57f6db38f9375",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-17.png",
+      "pixel_variance": 658.708740234375,
+      "sha256": "3cccf47edc923b01f92fce98afb7f42999ff0ab15f20eb48b625de7c72e248b6",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-18.png",
+      "pixel_variance": 867.4161376953125,
+      "sha256": "597e3ca8fdb3f0e4633954ffe8c855162884e1f7fe2336c512e67a8218fd987a",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-19.png",
+      "pixel_variance": 899.7869262695312,
+      "sha256": "a7efcefad54fcf9332279a508d05d429ac8575c8a1ed24fb170be33f7e7eafbb",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-20.png",
+      "pixel_variance": 1083.030517578125,
+      "sha256": "9447d62ba6839c0538884835ae4270fec2a544c46e496b56446094a79417ff3c",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    },
+    {
+      "page": "page-21.png",
+      "pixel_variance": 860.9539794921875,
+      "sha256": "9fe2f968778a120114604512524a90525736688ca0f4707c814b22709d8dcf5f",
+      "shape": [
+        2000,
+        1414,
+        3
+      ]
+    }
+  ],
+  "page_count": 21,
+  "schema_version": "1.0.0",
+  "template_sha256": "5d63984ba4a891092bee8defb00cb29f63a24350a4a6e5f82b1087b14aef6dfa",
+  "warnings": [
+    "T11 render uses temporary fontconfig to expose Songti SC/Heiti SC and Noto fallback to LibreOffice/Poppler."
+  ]
+}

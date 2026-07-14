@@ -1,0 +1,9 @@
+parameter,value,unit,source
+environment_id,CartPole-v1,,experiment_matrix
+max_episode_steps,500,steps,CartPole-v1 TimeLimit
+x_termination_abs,2.4,m,CartPole-v1
+theta_termination_abs,0.20943951023931953,rad,CartPole-v1
+action_0_force,-10.0,N,CartPole-v1
+action_1_force,10.0,N,CartPole-v1
+time_step,0.02,s,CartPole-v1
+gravity,9.8,m/s^2,CartPole-v1

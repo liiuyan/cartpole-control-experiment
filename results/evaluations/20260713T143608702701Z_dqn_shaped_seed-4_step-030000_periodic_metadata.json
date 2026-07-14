@@ -1,0 +1,118 @@
+{
+  "algorithm": "dqn",
+  "algorithm_params": {
+    "amsgrad": true,
+    "batch_size": 128,
+    "epsilon_decay_constant": 2500,
+    "epsilon_end": 0.01,
+    "epsilon_schedule": "exponential_by_global_step",
+    "epsilon_start": 0.9,
+    "gamma": 0.99,
+    "gradient_clip_mode": "value",
+    "gradient_clip_value": 100.0,
+    "gradient_steps_per_update": 1,
+    "greedy_tie_breaking": "lowest_action_index",
+    "hidden_activation": "ReLU",
+    "hidden_sizes": [
+      128,
+      128
+    ],
+    "learning_rate": 0.0003,
+    "loss": "SmoothL1Loss",
+    "loss_beta": 1.0,
+    "loss_reduction": "mean",
+    "network_initialization": "torch_nn_linear_default",
+    "observation_dtype": "float32",
+    "observation_normalization": false,
+    "optimize_min_replay_size": 128,
+    "optimizer": "AdamW",
+    "optimizer_betas": [
+      0.9,
+      0.999
+    ],
+    "optimizer_epsilon": 1e-08,
+    "optimizer_weight_decay": 0.01,
+    "output_activation": "identity",
+    "replay_capacity": 10000,
+    "replay_sampling": "uniform_without_replacement",
+    "state_order": [
+      "x",
+      "x_dot",
+      "theta",
+      "theta_dot"
+    ],
+    "target_tau": 0.005,
+    "target_update_frequency": "every_environment_step",
+    "train_frequency_steps": 1
+  },
+  "checkpoint_step": 30000,
+  "command": [
+    "evaluate_checkpoints",
+    "periodic",
+    "dqn_shaped",
+    "4",
+    "30000"
+  ],
+  "config_id": "dqn_shaped",
+  "ended_at_utc": "2026-07-13T14:36:09.068564Z",
+  "environment": {
+    "action_force": {
+      "0": -10.0,
+      "1": 10.0
+    },
+    "id": "CartPole-v1",
+    "library": "gymnasium",
+    "library_version": "1.3.0",
+    "max_episode_steps": 500,
+    "physics": {
+      "force_magnitude": 10.0,
+      "gravity": 9.8,
+      "kinematics_integrator": "euler",
+      "length_half_pole": 0.5,
+      "mass_cart": 1.0,
+      "mass_pole": 0.1,
+      "time_step": 0.02
+    },
+    "theta_termination_abs_radians": 0.20943951023931953,
+    "x_termination_abs": 2.4
+  },
+  "exit_code": 0,
+  "formal": true,
+  "platform": {
+    "architecture": "arm64",
+    "cpu": "arm",
+    "device": "cpu",
+    "logical_cores": 8,
+    "memory_bytes": null,
+    "os": "Darwin",
+    "os_version": "24.6.0",
+    "physical_cores": null,
+    "torch_num_threads": 1
+  },
+  "provenance": {
+    "config_sha256": "68a6871787d28dff8ce34022dde89498a23ae02ee117999a5612e6c805ed3101",
+    "git_commit": null,
+    "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+    "source_manifest_sha256": "048d33a0432ec3efbf50cb61bfb1b321d49ed449248f51301143aea56e963418"
+  },
+  "reward_mode": "position_angle",
+  "run_id": "20260713T143608702701Z_dqn_shaped_seed-4_step-030000_periodic",
+  "run_kind": "periodic_evaluation",
+  "schema_version": "1.0.0",
+  "software": {
+    "gymnasium": "1.3.0",
+    "imageio": "2.37.3",
+    "matplotlib": "3.11.0",
+    "numpy": "2.4.3",
+    "pygame": "2.6.1",
+    "python": "3.13.5",
+    "scipy": "1.18.0",
+    "torch": "2.13.0"
+  },
+  "source_run_id": "20260713T143317315564Z_dqn_shaped_seed-4",
+  "started_at_utc": "2026-07-13T14:36:09.067903Z",
+  "status": "completed",
+  "supersedes_run_id": null,
+  "train_seed": 4,
+  "train_steps": 100000
+}

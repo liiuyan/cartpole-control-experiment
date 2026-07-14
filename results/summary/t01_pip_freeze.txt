@@ -1,0 +1,31 @@
+# Editable install with no version control (cartpole-control-experiment==0.1.0)
+-e /Users/lihouyan/Documents/AI赋能自动控制原理/cartpole_experiment
+cloudpickle==3.1.2
+contourpy==1.3.3
+cycler==0.12.1
+Farama-Notifications==0.0.6
+filelock==3.29.7
+fonttools==4.63.0
+fsspec==2026.6.0
+gymnasium==1.3.0
+ImageIO==2.37.3
+Jinja2==3.1.6
+kiwisolver==1.5.0
+MarkupSafe==3.0.3
+matplotlib==3.11.0
+mpmath==1.3.0
+networkx==3.6.1
+numpy==2.4.3
+packaging==26.2
+pillow==12.3.0
+pip==25.1.1
+pygame==2.6.1
+pygame-ce==2.5.7
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+scipy==1.18.0
+setuptools==83.0.0
+six==1.17.0
+sympy==1.14.0
+torch==2.13.0
+typing_extensions==4.16.0

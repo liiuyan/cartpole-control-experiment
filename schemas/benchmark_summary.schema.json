@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "benchmark_summary.schema.json",
+  "title": "Local or server 10k resource benchmark summary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "formal", "host_kind", "hardware", "hardware_fingerprint_sha256",
+    "matrix_sha256", "git_commit", "source_manifest_sha256", "created_at_utc",
+    "output_root", "peak_rss_method", "runs", "projected_total_wall_time_seconds",
+    "projected_storage_bytes"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "formal": {"const": false},
+    "host_kind": {"enum": ["local", "server"]},
+    "hardware": {"$ref": "run_metadata.schema.json#/properties/platform"},
+    "hardware_fingerprint_sha256": {"$ref": "#/$defs/sha256"},
+    "matrix_sha256": {"$ref": "#/$defs/sha256"},
+    "git_commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{7,64}$"},
+    "source_manifest_sha256": {"$ref": "#/$defs/sha256"},
+    "created_at_utc": {"type": "string", "format": "date-time"},
+    "output_root": {"type": "string", "pattern": "^/", "minLength": 2},
+    "peak_rss_method": {"const": "resource.getrusage_ru_maxrss_normalized_to_bytes"},
+    "runs": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "config_id", "algorithm", "train_seed", "train_steps", "wall_time_seconds",
+          "steps_per_second", "peak_rss_bytes", "checkpoint_bytes"
+        ],
+        "properties": {
+          "config_id": {"enum": ["q_shaped", "dqn_shaped"]},
+          "algorithm": {"enum": ["q_learning", "dqn"]},
+          "train_seed": {"const": 0},
+          "train_steps": {"const": 10000},
+          "wall_time_seconds": {"type": "number", "exclusiveMinimum": 0},
+          "steps_per_second": {"type": "number", "exclusiveMinimum": 0},
+          "peak_rss_bytes": {"type": "integer", "minimum": 1},
+          "checkpoint_bytes": {"type": "integer", "minimum": 1}
+        }
+      }
+    },
+    "projected_total_wall_time_seconds": {"type": "number", "exclusiveMinimum": 0},
+    "projected_storage_bytes": {"type": "integer", "minimum": 1}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

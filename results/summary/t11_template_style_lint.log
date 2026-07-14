@@ -1,0 +1,14 @@
+[style_lint] direct run-formatting runs: 42
+[style_lint] direct paragraph-formatting paragraphs: 31
+[style_lint] top fonts by char count: 黑体;SimHei(21)
+[style_lint] heading-like paragraphs not using Heading styles (first 10):
+  - #2: style='列出段落1' text='1 问题分析'
+  - #3: style='Normal' text='1.1	Cart Pole系统与强化学习环境'
+  - #6: style='Normal' text='1.2	算法与奖励函数设计'
+  - #9: style='列出段落1' text='2 实验过程'
+  - #11: style='Normal' text='2.1	环境构建与参数设置'
+  - #13: style='Normal' text='2.2	智能体训练过程'
+  - #15: style='Normal' text='2.3	关键参数验证'
+  - #17: style='Normal' text='2.4	扩展对比（选做）'
+  - #19: style='列出段落1' text='3 实验结果及分析'
+  - #21: style='Normal' text='3.1	训练过程分析'

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schemas/report_metadata.schema.json",
+  "schema_version": "1.0.0",
+  "title": "任务1实验报告（基于强化学习的倒立摆控制）",
+  "student_name": "李厚言",
+  "student_id": "24013443",
+  "class_name": "智机试验2402",
+  "target_page_min": 18,
+  "target_page_max": 24,
+  "citation_style": "GB/T 7714 顺序编码制",
+  "template_path": "../任务1实验报告参考模板.docx",
+  "output_filename": "任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx",
+  "output_path": "../任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx"
+}

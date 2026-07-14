@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "report_metadata.schema.json",
+  "title": "Final report metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "title", "student_name", "student_id", "class_name",
+    "target_page_min", "target_page_max", "citation_style", "template_path", "output_filename", "output_path"
+  ],
+  "properties": {
+    "$schema": {"const": "../schemas/report_metadata.schema.json"},
+    "schema_version": {"const": "1.0.0"},
+    "title": {"const": "任务1实验报告（基于强化学习的倒立摆控制）"},
+    "student_name": {"const": "李厚言"},
+    "student_id": {"const": "24013443"},
+    "class_name": {"const": "智机试验2402"},
+    "target_page_min": {"const": 18},
+    "target_page_max": {"const": 24},
+    "citation_style": {"const": "GB/T 7714 顺序编码制"},
+    "template_path": {"const": "../任务1实验报告参考模板.docx"},
+    "output_filename": {"const": "任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx"},
+    "output_path": {"const": "../任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx"}
+  }
+}

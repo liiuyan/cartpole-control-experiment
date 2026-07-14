@@ -1,0 +1,8 @@
+test_formal_cli_rejects_pending_p01 (tests.test_runner.RunnerTests.test_formal_cli_rejects_pending_p01) ... ok
+test_nonformal_training_refuses_project_results_root (tests.test_runner.RunnerTests.test_nonformal_training_refuses_project_results_root) ... ok
+test_short_training_writes_budget_cutoff_and_checkpoints (tests.test_runner.RunnerTests.test_short_training_writes_budget_cutoff_and_checkpoints) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.876s
+
+OK

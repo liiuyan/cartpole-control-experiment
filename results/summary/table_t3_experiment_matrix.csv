@@ -1,0 +1,9 @@
+config_id,algorithm,reward_mode,alpha,epsilon_decay,learning_rate,train_steps,train_seeds
+q_native,q_learning,native,0.1,80000,,100000,"[0, 1, 2, 3, 4]"
+q_shaped,q_learning,position_angle,0.1,80000,,100000,"[0, 1, 2, 3, 4]"
+q_alpha_low,q_learning,position_angle,0.05,80000,,100000,"[0, 1, 2, 3, 4]"
+q_alpha_high,q_learning,position_angle,0.2,80000,,100000,"[0, 1, 2, 3, 4]"
+q_epsilon_fast,q_learning,position_angle,0.1,40000,,100000,"[0, 1, 2, 3, 4]"
+q_epsilon_slow,q_learning,position_angle,0.1,100000,,100000,"[0, 1, 2, 3, 4]"
+dqn_native,dqn,native,,2500,0.0003,100000,"[0, 1, 2, 3, 4]"
+dqn_shaped,dqn,position_angle,,2500,0.0003,100000,"[0, 1, 2, 3, 4]"

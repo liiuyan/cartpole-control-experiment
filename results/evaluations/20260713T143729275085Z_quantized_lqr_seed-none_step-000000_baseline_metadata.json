@@ -1,0 +1,107 @@
+{
+  "algorithm": "lqr",
+  "algorithm_params": {
+    "action_mapping": "int((-K @ state) >= 0)",
+    "dare_residual_frobenius_max": 1e-08,
+    "dare_solver": "scipy.linalg.solve_discrete_are",
+    "discretization": "forward_euler",
+    "linearization_point": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "q_diagonal": [
+      0.1736111111111111,
+      0.0,
+      22.797266319526,
+      0.0
+    ],
+    "r_diagonal": [
+      0.01
+    ],
+    "reference_gain": [
+      -3.61264698,
+      -6.5591744,
+      -68.49096996,
+      -14.09735162
+    ],
+    "reference_gain_absolute_tolerance": 1e-06,
+    "required_controllability_rank": 4,
+    "state_order": [
+      "x",
+      "x_dot",
+      "theta",
+      "theta_dot"
+    ],
+    "time_step": 0.02
+  },
+  "checkpoint_step": 0,
+  "command": [
+    "evaluate_checkpoints",
+    "blind",
+    "quantized_lqr"
+  ],
+  "config_id": "quantized_lqr",
+  "ended_at_utc": "2026-07-13T14:37:29.666769Z",
+  "environment": {
+    "action_force": {
+      "0": -10.0,
+      "1": 10.0
+    },
+    "id": "CartPole-v1",
+    "library": "gymnasium",
+    "library_version": "1.3.0",
+    "max_episode_steps": 500,
+    "physics": {
+      "force_magnitude": 10.0,
+      "gravity": 9.8,
+      "kinematics_integrator": "euler",
+      "length_half_pole": 0.5,
+      "mass_cart": 1.0,
+      "mass_pole": 0.1,
+      "time_step": 0.02
+    },
+    "theta_termination_abs_radians": 0.20943951023931953,
+    "x_termination_abs": 2.4
+  },
+  "exit_code": 0,
+  "formal": true,
+  "platform": {
+    "architecture": "arm64",
+    "cpu": "arm",
+    "device": "cpu",
+    "logical_cores": 8,
+    "memory_bytes": null,
+    "os": "Darwin",
+    "os_version": "24.6.0",
+    "physical_cores": null,
+    "torch_num_threads": 1
+  },
+  "provenance": {
+    "config_sha256": "c57f6513a200ef2fba41f001d3b2cf66c6b001df6366165d41b71b8b7e21c5cd",
+    "git_commit": null,
+    "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+    "source_manifest_sha256": "048d33a0432ec3efbf50cb61bfb1b321d49ed449248f51301143aea56e963418"
+  },
+  "reward_mode": "native",
+  "run_id": "20260713T143729275085Z_quantized_lqr_seed-none_step-000000_baseline",
+  "run_kind": "baseline_evaluation",
+  "schema_version": "1.0.0",
+  "software": {
+    "gymnasium": "1.3.0",
+    "imageio": "2.37.3",
+    "matplotlib": "3.11.0",
+    "numpy": "2.4.3",
+    "pygame": "2.6.1",
+    "python": "3.13.5",
+    "scipy": "1.18.0",
+    "torch": "2.13.0"
+  },
+  "source_run_id": null,
+  "started_at_utc": "2026-07-13T14:37:29.665070Z",
+  "status": "completed",
+  "supersedes_run_id": null,
+  "train_seed": null,
+  "train_steps": null
+}

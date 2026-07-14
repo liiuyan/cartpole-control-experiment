@@ -1,0 +1,47 @@
+{
+  "created_at_utc": "2026-07-13T14:20:09.447664Z",
+  "formal": false,
+  "git_commit": null,
+  "hardware": {
+    "architecture": "arm64",
+    "cpu": "arm",
+    "device": "cpu",
+    "logical_cores": 8,
+    "memory_bytes": null,
+    "os": "Darwin",
+    "os_version": "24.6.0",
+    "physical_cores": null,
+    "torch_num_threads": 1
+  },
+  "hardware_fingerprint_sha256": "8aea9db5eea7523da3276016c7048486b6887d89cc6acc5dd7dc8b9724075db0",
+  "host_kind": "local",
+  "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+  "output_root": "/private/tmp/cartpole-benchmark-S7Dj3U",
+  "peak_rss_method": "resource.getrusage_ru_maxrss_normalized_to_bytes",
+  "projected_storage_bytes": 89879405,
+  "projected_total_wall_time_seconds": 846.0892791161314,
+  "runs": [
+    {
+      "algorithm": "q_learning",
+      "checkpoint_bytes": 5709,
+      "config_id": "q_shaped",
+      "peak_rss_bytes": 217858048,
+      "steps_per_second": 13703.19944079494,
+      "train_seed": 0,
+      "train_steps": 10000,
+      "wall_time_seconds": 0.729756582994014
+    },
+    {
+      "algorithm": "dqn",
+      "checkpoint_bytes": 1617044,
+      "config_id": "dqn_shaped",
+      "peak_rss_bytes": 305856512,
+      "steps_per_second": 1594.4835862656037,
+      "train_seed": 0,
+      "train_steps": 10000,
+      "wall_time_seconds": 6.271623042179272
+    }
+  ],
+  "schema_version": "1.0.0",
+  "source_manifest_sha256": "35a7ce37938e78ef6f7b2afc0d955652c983c1d6a0c27dba72a5f7024202b94c"
+}

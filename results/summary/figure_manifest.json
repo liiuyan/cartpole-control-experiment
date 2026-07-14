@@ -1,0 +1,457 @@
+{
+  "created_at_utc": "2026-07-14T15:39:19.435134Z",
+  "figure_count": 8,
+  "figures": [
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F1",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F1_cartpole_schematic.png",
+          "sha256": "d7e6bd605b713530ea5d1ec1a7d896764cc70ed48615a2352d71743d4abdd46c",
+          "size_bytes": 64930
+        },
+        {
+          "path": "figures/F1_cartpole_schematic.svg",
+          "sha256": "1aafb887fe42a390deb96a7ebb42deb4f1387725a6036bb45ad1d20fe8302d46",
+          "size_bytes": 27002
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    },
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F2",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F2_learning_curve_shaped.png",
+          "sha256": "61a89e51a72c76fd7045ccdfb6dadb12ebbb34443809b2e5dc1f887370e86f9d",
+          "size_bytes": 185763
+        },
+        {
+          "path": "figures/F2_learning_curve_shaped.svg",
+          "sha256": "f2399eff9c8a350b11c087c068a31bf065c40ba0e91bf4da9f35f87872be1c03",
+          "size_bytes": 45188
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    },
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F3",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F3_reward_ablation.png",
+          "sha256": "2678c6ebf1fe4932761ef94a760c601635c48b103d09455053cd4364d7ce2be7",
+          "size_bytes": 87041
+        },
+        {
+          "path": "figures/F3_reward_ablation.svg",
+          "sha256": "9287f14023068690d360952807f4ea8c19cf63e2c97a9090dd93fade6c69f7c1",
+          "size_bytes": 40724
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    },
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F4",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F4_q_alpha_sensitivity.png",
+          "sha256": "4bdf7715f6b49448f7e6703d46e310fa7ba71b32f64d7d843701288c2683fffd",
+          "size_bytes": 139760
+        },
+        {
+          "path": "figures/F4_q_alpha_sensitivity.svg",
+          "sha256": "b2fb8a7f89c4bf116ac25854af9190d67133ecf83a26053116a1d5f440c23591",
+          "size_bytes": 56549
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    },
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F5",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F5_q_epsilon_sensitivity.png",
+          "sha256": "56dda3233721b6be60bb2593b57c728d3b12f675900ed1e2da9eb3e8672f9a57",
+          "size_bytes": 154340
+        },
+        {
+          "path": "figures/F5_q_epsilon_sensitivity.svg",
+          "sha256": "2b99cec7c2bf5063b40edb6e31b80cade02dd594a82a2ff1d75c59f3107ae1d7",
+          "size_bytes": 59800
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    },
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F6",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F6_final_performance.png",
+          "sha256": "d03f415ea3bd77b1889ae1fa3f8a460425e9d20bdd15fc50ffc95cf6437e2407",
+          "size_bytes": 94656
+        },
+        {
+          "path": "figures/F6_final_performance.svg",
+          "sha256": "d33431676cd2f20d034a7046051a5bbc37975e5f5f99a4f08008307368486f26",
+          "size_bytes": 41763
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    },
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F7",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F7_representative_keyframes.png",
+          "sha256": "893fa0d85fb261153d579846b66c21414dead34194522351232f253ef41405e3",
+          "size_bytes": 156819
+        },
+        {
+          "path": "figures/F7_representative_keyframes.svg",
+          "sha256": "93f1a925a3c608c92cd39b1c9b28c1eacd88b564dd43e2af6bbe11ee2d9b3289",
+          "size_bytes": 178527
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    },
+    {
+      "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
+      "figure_id": "F8",
+      "input_files": [
+        {
+          "path": "summary/table_t1_environment_parameters.csv",
+          "sha256": "679d5d5dc6f11e7d0542a4c6b3de8cf0b9b09be3b6465310560a1395136f3fba"
+        },
+        {
+          "path": "summary/table_t2_method_parameters.csv",
+          "sha256": "aac749b26640a21e11948e037c719a1a55dc85be7f632ad54c428fff17adacc3"
+        },
+        {
+          "path": "summary/table_t3_experiment_matrix.csv",
+          "sha256": "449eca132c60d11d93b44fba735cd86322b98b691feee3c60f6d43a3c886d57b"
+        },
+        {
+          "path": "summary/table_t4_final_blind_metrics.csv",
+          "sha256": "6ca50cd9ba83f41fddc6115e2560c6473c4c9c86be508c837e26879f992acb90"
+        },
+        {
+          "path": "summary/periodic_seed_checkpoint_summary.csv",
+          "sha256": "1b2ca63088f24c100e106e27dac23daf47b1f5989f76feec62a078010adcc3a4"
+        },
+        {
+          "path": "summary/periodic_config_checkpoint_summary.csv",
+          "sha256": "0fe3f7f924bab1e13ddd783bd291edbc988dd55359d409e418b2c98d7f85e387"
+        },
+        {
+          "path": "summary/blind_seed_summary.csv",
+          "sha256": "30998d2611a66799976bbe1504ecacfcddbcb0c04e05fa2c3b6d9cf5ecc74c23"
+        },
+        {
+          "path": "summary/aulc_summary.csv",
+          "sha256": "b33da73e06f953eeb13a38a153cee0adf67a2aa8d11c7f4c1536b03c8f92f0e3"
+        },
+        {
+          "path": "summary/training_time_summary.csv",
+          "sha256": "40bf831f7bed4c550e14e4d6fd90cf29a9bf0d94f4ddc66c6bbfd44e92c74883"
+        }
+      ],
+      "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "outputs": [
+        {
+          "path": "figures/F8_representative_trajectories.png",
+          "sha256": "d70508ca5022767d0728de30ba09546d872154befce8486f3de55898d5f24c54",
+          "size_bytes": 291031
+        },
+        {
+          "path": "figures/F8_representative_trajectories.svg",
+          "sha256": "1a9fd9f6bded286513ec9a5d3e5cfd2bc9a005f875ba1b2132cd3986622ca7c7",
+          "size_bytes": 182381
+        }
+      ],
+      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+    }
+  ],
+  "raw_input_file_count": 1055,
+  "raw_input_manifest_sha256": "1a18f359059eed3ebb42b98aba87caf4f2f5e41cd7269179df1260aee98ec26d",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,273 @@
+{
+  "created_at_utc": "2026-07-14T15:38:55.253610Z",
+  "file_count": 53,
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "85efda79dc62b5c4e43faf8abd195df21ac45b8240236e864404de92dd5afd9a",
+      "size_bytes": 296
+    },
+    {
+      "path": "DECISIONS.md",
+      "sha256": "30c0dfae44f693ca3b8dda85fe80cdb41f540bf9d12e5fa1918ebd9c66a6d735",
+      "size_bytes": 5739
+    },
+    {
+      "path": "IMPLEMENTATION_PROMPT.md",
+      "sha256": "f242d5c0b39d3b1f99f040e80996604b3b388335d4de390bc923f85a7fdd074f",
+      "size_bytes": 10224
+    },
+    {
+      "path": "README.md",
+      "sha256": "da629c5e07bf26808985129edc8600632d055a1c5b54b44b7cd8eebd401262dd",
+      "size_bytes": 5156
+    },
+    {
+      "path": "TASKS.md",
+      "sha256": "97286ddea7fb624cc9bb790b0733e81f55686bf56c0971b27727c99323a1006e",
+      "size_bytes": 9764
+    },
+    {
+      "path": "configs/experiment_matrix.json",
+      "sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+      "size_bytes": 9817
+    },
+    {
+      "path": "configs/report_metadata.json",
+      "sha256": "c95c2dcb0883615b5575704984b21090a16c4c683e56348059fab2e3a3900e23",
+      "size_bytes": 628
+    },
+    {
+      "path": "docs/01_需求与评分映射.md",
+      "sha256": "66c2c15d164bf0ed95f52bd4fc9c8900ba47523d7356685d11db75a7f425e834",
+      "size_bytes": 3995
+    },
+    {
+      "path": "docs/02_技术架构.md",
+      "sha256": "1f953175dcd9e0e1ebdb6cfea61fcc0f7e654df653d4b52db560eb19df9ebf7f",
+      "size_bytes": 35040
+    },
+    {
+      "path": "docs/03_实验执行规范.md",
+      "sha256": "b92e83c1b9964449a5075690a9625f2989b8cabd8f8e392155a698d29ba4c05a",
+      "size_bytes": 18709
+    },
+    {
+      "path": "docs/04_数据与图表规范.md",
+      "sha256": "9024650534e363e2a75c966e6f11f82c6eb955b832ce02a966e2a11dee4531da",
+      "size_bytes": 8460
+    },
+    {
+      "path": "docs/05_报告编写规范.md",
+      "sha256": "529a638f069e8da873d38b077eee61142995c8c03413889e7ca3af52da0c3801",
+      "size_bytes": 6290
+    },
+    {
+      "path": "docs/06_测试与验收.md",
+      "sha256": "7ec4d4d50ee8a990e31e80763bc73e9e8939dd9c877e3d6bbac4e71d061a2dc9",
+      "size_bytes": 32443
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "7117fb0623f632f71ec48c37e6f43b5a5c498ed027d600bab1b165f16142e744",
+      "size_bytes": 621
+    },
+    {
+      "path": "requirements-dev.txt",
+      "sha256": "756cc9e506ae4ee1a6f6c0507088b5cfc0dc8ba350fb2d2d46f1ffa72033adb6",
+      "size_bytes": 19
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "0c863f26df9572d3bf83187e8a1892c9318f70b410bae4e2bb63eed6f39872c1",
+      "size_bytes": 124
+    },
+    {
+      "path": "schemas/README.md",
+      "sha256": "ad70ebd7cf516dacd0044c38f388d6e398abc2eba23a8774a70856e4b42afc0e",
+      "size_bytes": 1255
+    },
+    {
+      "path": "schemas/benchmark_summary.schema.json",
+      "sha256": "9912eeb66b936f8a7fb37157c1c5d76f152c4364d354fec519f829cf4724bdaf",
+      "size_bytes": 2310
+    },
+    {
+      "path": "schemas/episode_record.schema.json",
+      "sha256": "19215db85ed6ca03cd9f7ea6f27635ac5fbb9c114f51d21a19b36f015c50b224",
+      "size_bytes": 3879
+    },
+    {
+      "path": "schemas/evaluation_record.schema.json",
+      "sha256": "73445fa9a8f1f53b4d5f05f97cca0d67d9e08a08b123ac5a31000015935aaa8b",
+      "size_bytes": 5287
+    },
+    {
+      "path": "schemas/experiment_config.schema.json",
+      "sha256": "a0b0b6fe758a42c53c984a1600483c9db71169db858dbed29dfba8128d5e3474",
+      "size_bytes": 4433
+    },
+    {
+      "path": "schemas/experiment_matrix.schema.json",
+      "sha256": "c20d9fde5a6a986b2adb14b93ec45d2e17ecbb98167c33ad4e947c3a849d4825",
+      "size_bytes": 6972
+    },
+    {
+      "path": "schemas/project_state.schema.json",
+      "sha256": "c0f2ca00929f49cd828fd8fa6b1c062d1ed0cbb7e1e5fb5bb13dc9daf4880b1d",
+      "size_bytes": 5322
+    },
+    {
+      "path": "schemas/report_metadata.schema.json",
+      "sha256": "969bf08d3c35ae08da71e33a0261ba758c299a7b6b5a1eae09d68ce8b44176e4",
+      "size_bytes": 1213
+    },
+    {
+      "path": "schemas/run_metadata.schema.json",
+      "sha256": "a16dfec8a3deb959b5b35c58afdcdde7790edbad58694cc17a12035b6788bf74",
+      "size_bytes": 10458
+    },
+    {
+      "path": "schemas/trajectory_step_record.schema.json",
+      "sha256": "2b465c28d5936be98dbe6068c8e743de398d54d3ccf165c8bf6cbed135196621",
+      "size_bytes": 2546
+    },
+    {
+      "path": "src/cartpole_experiment/__init__.py",
+      "sha256": "e23cd377e25ae517e8ca1a7845c1e602345ccd16375900045fe7df9f39666935",
+      "size_bytes": 689
+    },
+    {
+      "path": "src/cartpole_experiment/__main__.py",
+      "sha256": "b495e5b8dc93f42a5129757e8fe565877a93fb85fea20c546ec5fb74b1b22544",
+      "size_bytes": 131
+    },
+    {
+      "path": "src/cartpole_experiment/analysis.py",
+      "sha256": "640bbf3e2898e32d250ea92031afa7ae17797b8adee985a5f480bd40aabcd2e3",
+      "size_bytes": 43023
+    },
+    {
+      "path": "src/cartpole_experiment/cli.py",
+      "sha256": "b6adb288d84b0eedb672c5d147a779c1910a7d61f1d265b2a753b29d7bfa1679",
+      "size_bytes": 9790
+    },
+    {
+      "path": "src/cartpole_experiment/contracts.py",
+      "sha256": "4de13d1c2d934a9d85ae795d1823ea75d3b64415ec613343b58f815d80816cf5",
+      "size_bytes": 36102
+    },
+    {
+      "path": "src/cartpole_experiment/dqn.py",
+      "sha256": "c15506f4898243da75aedbdfc1ebb70c27fa285a3e30a0cfa969af279dd453db",
+      "size_bytes": 19222
+    },
+    {
+      "path": "src/cartpole_experiment/environment.py",
+      "sha256": "4ab93a5770c8cb3c85ff1f7d519fcde4789815cbbbb8d428c821bb549f7f2f05",
+      "size_bytes": 6420
+    },
+    {
+      "path": "src/cartpole_experiment/errors.py",
+      "sha256": "c46aedebda6459f683793b6e5b12e1cf8fbf9a9a59a42dce06f529c78846a7f4",
+      "size_bytes": 282
+    },
+    {
+      "path": "src/cartpole_experiment/evaluation.py",
+      "sha256": "cd86901581028016d674f40e741f29203827756f549a82f419de6bdb224aa681",
+      "size_bytes": 31161
+    },
+    {
+      "path": "src/cartpole_experiment/lqr.py",
+      "sha256": "cb1d1e92c5d646454891e1a26c9b17fcf33784246156634d6016cbb7b672e05b",
+      "size_bytes": 6839
+    },
+    {
+      "path": "src/cartpole_experiment/q_learning.py",
+      "sha256": "1a942a04b4c3852eedee51e845b328cf3d4282663f6dcd3d8e4dff329e934587",
+      "size_bytes": 10580
+    },
+    {
+      "path": "src/cartpole_experiment/reporting.py",
+      "sha256": "665ad1d96b9fe530b5f6039151993769ce8738f4f13a6750574bfb869c6c9c6c",
+      "size_bytes": 13433
+    },
+    {
+      "path": "src/cartpole_experiment/rewards.py",
+      "sha256": "65bb87eda0712011784cf318e79ba81c3bf262732c6d3ed9a54af99e6fd7f34a",
+      "size_bytes": 2413
+    },
+    {
+      "path": "src/cartpole_experiment/runner.py",
+      "sha256": "a47d742f10d68db4b68d3cd65a4f26280fb69dbc9f57563d19fc98221b1b4985",
+      "size_bytes": 32298
+    },
+    {
+      "path": "tests/README.md",
+      "sha256": "7f75d7b94c31689ee81d3225ef8539df003e4772313adfe581e120faaed938a1",
+      "size_bytes": 590
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "sha256": "f4a72ffc45d1922d8a9a5d922e5cd1c72a8996883672f0210a40687eb3fb8414",
+      "size_bytes": 5487
+    },
+    {
+      "path": "tests/test_contracts.py",
+      "sha256": "683ccf9d498714c335963920b09d0b099088b83a54da4c2f99c7fdefe2d82473",
+      "size_bytes": 7594
+    },
+    {
+      "path": "tests/test_dqn.py",
+      "sha256": "e56cd076b4c68971bb21e2d2f2cda5af97c12ae992f92ca2ce423b3b5a9c4b3f",
+      "size_bytes": 8018
+    },
+    {
+      "path": "tests/test_environment.py",
+      "sha256": "ef1bbecfb22758ade8cd58e26d362043f033e50b90a5ec4ca17e64809ae5f091",
+      "size_bytes": 4643
+    },
+    {
+      "path": "tests/test_evaluation.py",
+      "sha256": "fc9ae36d2e9c8a2b0b79927ac2732e3b3c9dabe1b97835e2b50646911a70da08",
+      "size_bytes": 10582
+    },
+    {
+      "path": "tests/test_framework_files.py",
+      "sha256": "c78a003e730740626549b986cffa53550d42475fb5988a8682b5401306f41b99",
+      "size_bytes": 5750
+    },
+    {
+      "path": "tests/test_lqr_and_baselines.py",
+      "sha256": "c1e7feedb4d3d978b8efb4752757c21eb743b85deb53b3f44792bd0adced1ce7",
+      "size_bytes": 3548
+    },
+    {
+      "path": "tests/test_q_learning.py",
+      "sha256": "618f015572778ec4fb47c9e2922ad2e40ecfd6439c3d079aba642207a6a2cb40",
+      "size_bytes": 8696
+    },
+    {
+      "path": "tests/test_reporting.py",
+      "sha256": "fa6e460d2cbc8a1bfe2d3270c3121b1a3646f3db37a803532ac842a801e94fbe",
+      "size_bytes": 6104
+    },
+    {
+      "path": "tests/test_rewards_and_io.py",
+      "sha256": "05ef81d1b37f1e479944206e0958171d1246e3092326046335a7c0aef6d7c8f3",
+      "size_bytes": 6208
+    },
+    {
+      "path": "tests/test_runner.py",
+      "sha256": "8f99c0ba36c06b0e5d1713e9b9ce63cf952a90d7f65064bdf007e84e41f4abd2",
+      "size_bytes": 4198
+    },
+    {
+      "path": "tests/test_schema_validation.py",
+      "sha256": "7af1d72016cb8de0d07c8607687bbe1896b97a7f607440744ab5b83df661d3ee",
+      "size_bytes": 9491
+    }
+  ],
+  "purpose": "T12 pre-publication current implementation source manifest.",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,14 @@
+[style_lint] direct run-formatting runs: 830
+[style_lint] direct paragraph-formatting paragraphs: 857
+[style_lint] top fonts by char count: Songti SC(14318), Courier New(823), Heiti SC(306), Cambria Math(284)
+[style_lint] heading-like paragraphs not using Heading styles (first 10):
+  - #1: style='Normal' text='任务1实验报告（基于强化学习的倒立摆控制）'
+  - #4: style='Normal' text='1 问题分析'
+  - #5: style='Normal' text='1.1 Cart Pole 系统与强化学习环境'
+  - #12: style='Normal' text='1.2 算法与奖励函数设计'
+  - #26: style='Normal' text='2 实验过程'
+  - #27: style='Normal' text='2.1 环境构建与参数设置'
+  - #32: style='Normal' text='2.2 智能体训练过程'
+  - #36: style='Normal' text='2.3 关键参数验证'
+  - #44: style='Normal' text='2.4 扩展对比'
+  - #47: style='Normal' text='3 实验结果及分析'

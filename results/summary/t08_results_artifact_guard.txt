@@ -1,0 +1,3 @@
+results/checkpoints/.gitkeep
+results/evaluations/.gitkeep
+results/raw/.gitkeep

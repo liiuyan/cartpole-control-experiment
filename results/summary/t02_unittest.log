@@ -1,0 +1,46 @@
+test_registered_matrix_expands_to_eight_configs (test_contracts.ConfigContractTests.test_registered_matrix_expands_to_eight_configs) ... ok
+test_seed_groups_must_be_pairwise_disjoint (test_contracts.ConfigContractTests.test_seed_groups_must_be_pairwise_disjoint) ... ok
+test_budget_cutoff_is_a_record_layer_truncation (test_contracts.RecordContractTests.test_budget_cutoff_is_a_record_layer_truncation) ... ok
+test_random_seed_field_carries_action_rng_seed (test_contracts.RecordContractTests.test_random_seed_field_carries_action_rng_seed) ... ok
+test_representative_trajectory_contract_is_fixed (test_contracts.RecordContractTests.test_representative_trajectory_contract_is_fixed) ... ok
+test_smoke_evaluation_uses_only_registered_temporary_tuple (test_contracts.RecordContractTests.test_smoke_evaluation_uses_only_registered_temporary_tuple) ... ok
+test_success_definition_is_enforced (test_contracts.RecordContractTests.test_success_definition_is_enforced) ... ok
+test_invalid_action_is_rejected (test_contracts.TransitionContractTests.test_invalid_action_is_rejected) ... ok
+test_terminated_and_truncated_are_independent (test_contracts.TransitionContractTests.test_terminated_and_truncated_are_independent) ... ok
+test_contract_facts_match_experiment_matrix (test_environment.CartPoleEnvironmentTests.test_contract_facts_match_experiment_matrix) ... ok
+test_create_and_reset_cartpole_v1 (test_environment.CartPoleEnvironmentTests.test_create_and_reset_cartpole_v1) ... ok
+test_fixed_seed_reset_is_reproducible (test_environment.CartPoleEnvironmentTests.test_fixed_seed_reset_is_reproducible) ... ok
+test_invalid_actions_are_rejected_before_env_step (test_environment.CartPoleEnvironmentTests.test_invalid_actions_are_rejected_before_env_step) ... ok
+test_step_returns_native_reward_and_separate_flags (test_environment.CartPoleEnvironmentTests.test_step_returns_native_reward_and_separate_flags) ... ok
+test_time_limit_and_native_thresholds_are_preserved (test_environment.CartPoleEnvironmentTests.test_time_limit_and_native_thresholds_are_preserved) ... ok
+test_all_json_files_parse (test_framework_files.FrameworkFileTests.test_all_json_files_parse) ... ok
+test_config_schema_paths_resolve (test_framework_files.FrameworkFileTests.test_config_schema_paths_resolve) ... ok
+test_initial_project_state_requires_both_user_gates (test_framework_files.FrameworkFileTests.test_initial_project_state_requires_both_user_gates) ... ok
+test_markdown_local_links_resolve (test_framework_files.FrameworkFileTests.test_markdown_local_links_resolve) ... ok
+test_python_and_dependency_locks_match (test_framework_files.FrameworkFileTests.test_python_and_dependency_locks_match) ... ok
+test_report_identity_and_template_path_are_locked (test_framework_files.FrameworkFileTests.test_report_identity_and_template_path_are_locked) ... ok
+test_result_directories_contain_no_experiment_artifacts (test_framework_files.FrameworkFileTests.test_result_directories_contain_no_experiment_artifacts) ... skipped '已进入实施阶段；正式产物由 G4 审计，不再要求结果目录为空'
+test_schema_ids_and_local_refs_resolve (test_framework_files.FrameworkFileTests.test_schema_ids_and_local_refs_resolve) ... ok
+test_atomic_csv_preserves_field_order_and_nulls (test_rewards_and_io.OutputWriterTests.test_atomic_csv_preserves_field_order_and_nulls) ... ok
+test_atomic_json_refuses_overwrite (test_rewards_and_io.OutputWriterTests.test_atomic_json_refuses_overwrite) ... ok
+test_make_run_id_is_timestamped_and_seeded (test_rewards_and_io.OutputWriterTests.test_make_run_id_is_timestamped_and_seeded) ... ok
+test_sha256_file (test_rewards_and_io.OutputWriterTests.test_sha256_file) ... ok
+test_invalid_reward_inputs_fail (test_rewards_and_io.RewardFunctionTests.test_invalid_reward_inputs_fail) ... ok
+test_native_reward_preserves_raw_reward (test_rewards_and_io.RewardFunctionTests.test_native_reward_preserves_raw_reward) ... ok
+test_position_angle_boundaries (test_rewards_and_io.RewardFunctionTests.test_position_angle_boundaries) ... ok
+test_position_angle_ignores_velocity_terms (test_rewards_and_io.RewardFunctionTests.test_position_angle_ignores_velocity_terms) ... ok
+test_true_termination_overrides_shaping (test_rewards_and_io.RewardFunctionTests.test_true_termination_overrides_shaping) ... ok
+test_additional_properties_are_rejected (test_schema_validation.Draft202012SchemaTests.test_additional_properties_are_rejected) ... ok
+test_all_project_schemas_are_valid_draft202012_schemas (test_schema_validation.Draft202012SchemaTests.test_all_project_schemas_are_valid_draft202012_schemas) ... ok
+test_enum_and_mapping_mismatches_are_rejected (test_schema_validation.Draft202012SchemaTests.test_enum_and_mapping_mismatches_are_rejected) ... ok
+test_null_semantics_are_enforced (test_schema_validation.Draft202012SchemaTests.test_null_semantics_are_enforced) ... ok
+test_project_state_gate_consistency_is_enforced (test_schema_validation.Draft202012SchemaTests.test_project_state_gate_consistency_is_enforced) ... ok
+test_record_and_metadata_positive_samples_validate (test_schema_validation.Draft202012SchemaTests.test_record_and_metadata_positive_samples_validate) ... ok
+test_registered_config_state_and_report_metadata_validate (test_schema_validation.Draft202012SchemaTests.test_registered_config_state_and_report_metadata_validate) ... ok
+test_required_fields_are_enforced (test_schema_validation.Draft202012SchemaTests.test_required_fields_are_enforced) ... ok
+test_validator_version_is_locked (test_schema_validation.Draft202012SchemaTests.test_validator_version_is_locked) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 1.140s
+
+OK (skipped=1)

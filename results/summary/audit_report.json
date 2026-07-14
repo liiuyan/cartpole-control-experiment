@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "baseline_csv": 6,
+    "blind_csv": 40,
+    "checkpoint_files": 440,
+    "evaluation_metadata_json": 486,
+    "periodic_csv": 440,
+    "training_episode_csv": 40,
+    "training_metadata_json": 40
+  },
+  "created_at_utc": "2026-07-14T15:38:58.363813Z",
+  "errors": [],
+  "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
+  "row_counts": {
+    "baseline_rows": 600,
+    "blind_rows": 4000,
+    "periodic_rows": 8800,
+    "training_episode_rows": 46945
+  },
+  "schema_version": "1.0.0",
+  "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac",
+  "status": "passed",
+  "warnings": [
+    "训练记录包含 44 条 unknown termination_reason；原始记录保留，报告中需说明。"
+  ]
+}

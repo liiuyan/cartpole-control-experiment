@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "created_at_utc": "2026-07-13T13:13:55.408019Z",
+  "validator": {
+    "package": "jsonschema",
+    "version": "4.26.0",
+    "draft": "https://json-schema.org/draft/2020-12/schema"
+  },
+  "positive_checks": [
+    {
+      "name": "all_schemas_check_schema",
+      "passed": true
+    },
+    {
+      "name": "configs/experiment_matrix.json",
+      "schema": "experiment_matrix.schema.json",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "state/project_state.json",
+      "schema": "project_state.schema.json",
+      "passed": true,
+      "error": null
+    },
+    {
+      "name": "configs/report_metadata.json",
+      "schema": "report_metadata.schema.json",
+      "passed": true,
+      "error": null
+    }
+  ],
+  "negative_checks": [
+    {
+      "name": "project_state_unknown_field",
+      "schema": "project_state.schema.json",
+      "rejected": true,
+      "error": "Additional properties are not allowed ('extra' was unexpected)"
+    },
+    {
+      "name": "report_metadata_missing_required",
+      "schema": "report_metadata.schema.json",
+      "rejected": true,
+      "error": "'output_path' is a required property"
+    },
+    {
+      "name": "experiment_matrix_bad_train_steps",
+      "schema": "experiment_matrix.schema.json",
+      "rejected": true,
+      "error": "100000 was expected"
+    },
+    {
+      "name": "project_state_gate_mismatch",
+      "schema": "project_state.schema.json",
+      "rejected": true,
+      "error": "'approved' was expected"
+    }
+  ]
+}

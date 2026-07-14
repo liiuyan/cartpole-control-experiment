@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "run_metadata.schema.json",
+  "title": "Training, evaluation, baseline, smoke-test or benchmark run metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "run_id", "run_kind", "formal", "config_id", "algorithm",
+    "reward_mode", "train_seed", "train_steps", "checkpoint_step", "algorithm_params",
+    "environment", "software", "platform", "provenance", "command", "started_at_utc",
+    "ended_at_utc", "status", "exit_code", "source_run_id", "supersedes_run_id"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "run_id": {"type": "string", "minLength": 1},
+    "run_kind": {"enum": ["training", "periodic_evaluation", "blind_evaluation", "baseline_evaluation", "smoke_training", "smoke_evaluation", "benchmark"]},
+    "formal": {"type": "boolean"},
+    "config_id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "algorithm": {"enum": ["q_learning", "dqn", "lqr", "random"]},
+    "reward_mode": {"enum": ["native", "position_angle"]},
+    "train_seed": {"type": ["integer", "null"], "minimum": 0},
+    "train_steps": {"type": ["integer", "null"], "minimum": 1},
+    "checkpoint_step": {"type": ["integer", "null"], "minimum": 0},
+    "algorithm_params": {"type": "object"},
+    "environment": {"$ref": "experiment_matrix.schema.json#/$defs/environment"},
+    "software": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["python", "gymnasium", "torch", "numpy", "matplotlib", "scipy", "pygame", "imageio"],
+      "properties": {
+        "python": {"type": "string", "minLength": 1},
+        "gymnasium": {"type": "string", "minLength": 1},
+        "torch": {"type": "string", "minLength": 1},
+        "numpy": {"type": "string", "minLength": 1},
+        "matplotlib": {"type": "string", "minLength": 1},
+        "scipy": {"type": "string", "minLength": 1},
+        "pygame": {"type": "string", "minLength": 1},
+        "imageio": {"type": "string", "minLength": 1}
+      }
+    },
+    "platform": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["os", "os_version", "architecture", "cpu", "logical_cores", "physical_cores", "memory_bytes", "device", "torch_num_threads"],
+      "properties": {
+        "os": {"type": "string", "minLength": 1},
+        "os_version": {"type": "string", "minLength": 1},
+        "architecture": {"type": "string", "minLength": 1},
+        "cpu": {"type": "string", "minLength": 1},
+        "logical_cores": {"type": "integer", "minimum": 1},
+        "physical_cores": {"type": ["integer", "null"], "minimum": 1},
+        "memory_bytes": {"type": ["integer", "null"], "minimum": 1},
+        "device": {"const": "cpu"},
+        "torch_num_threads": {"const": 1}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["git_commit", "source_manifest_sha256", "matrix_sha256", "config_sha256"],
+      "properties": {
+        "git_commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{7,64}$"},
+        "source_manifest_sha256": {"$ref": "#/$defs/sha256"},
+        "matrix_sha256": {"$ref": "#/$defs/sha256"},
+        "config_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "command": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "started_at_utc": {"type": "string", "format": "date-time"},
+    "ended_at_utc": {"type": ["string", "null"], "format": "date-time"},
+    "status": {"enum": ["started", "completed", "failed", "invalidated"]},
+    "exit_code": {"type": ["integer", "null"]},
+    "source_run_id": {"type": ["string", "null"], "minLength": 1},
+    "supersedes_run_id": {"type": ["string", "null"], "minLength": 1}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"enum": ["completed", "failed", "invalidated"]}}},
+      "then": {"properties": {"ended_at_utc": {"type": "string", "format": "date-time"}, "exit_code": {"type": "integer"}}}
+    },
+    {
+      "if": {"properties": {"run_kind": {"enum": ["smoke_training", "smoke_evaluation", "benchmark"]}}},
+      "then": {"properties": {"formal": {"const": false}}},
+      "else": {"properties": {"formal": {"const": true}}}
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "q_learning"}}},
+      "then": {
+        "properties": {
+          "train_seed": {"enum": [0, 1, 2, 3, 4]},
+          "algorithm_params": {"$ref": "experiment_config.schema.json#/$defs/qLearningParams"}
+        },
+        "oneOf": [
+          {"properties": {"config_id": {"const": "q_native"}, "reward_mode": {"const": "native"}}},
+          {"properties": {"config_id": {"enum": ["q_shaped", "q_alpha_low", "q_alpha_high", "q_epsilon_fast", "q_epsilon_slow"]}, "reward_mode": {"const": "position_angle"}}}
+        ]
+      }
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "dqn"}}},
+      "then": {
+        "properties": {
+          "train_seed": {"enum": [0, 1, 2, 3, 4]},
+          "algorithm_params": {"$ref": "experiment_config.schema.json#/$defs/dqnParams"}
+        },
+        "oneOf": [
+          {"properties": {"config_id": {"const": "dqn_native"}, "reward_mode": {"const": "native"}}},
+          {"properties": {"config_id": {"const": "dqn_shaped"}, "reward_mode": {"const": "position_angle"}}}
+        ]
+      }
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "random"}}},
+      "then": {
+        "properties": {
+          "config_id": {"const": "random_baseline"},
+          "reward_mode": {"const": "native"},
+          "train_seed": {"enum": [0, 1, 2, 3, 4]},
+          "train_steps": {"const": null},
+          "checkpoint_step": {"const": 0},
+          "run_kind": {"const": "baseline_evaluation"},
+          "source_run_id": {"const": null},
+          "algorithm_params": {"const": {}}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"algorithm": {"const": "lqr"}}},
+      "then": {
+        "properties": {
+          "config_id": {"const": "quantized_lqr"},
+          "train_seed": {"const": null},
+          "train_steps": {"const": null},
+          "checkpoint_step": {"const": 0},
+          "reward_mode": {"const": "native"},
+          "run_kind": {"const": "baseline_evaluation"},
+          "source_run_id": {"const": null},
+          "algorithm_params": {"$ref": "experiment_matrix.schema.json#/$defs/lqrBaseline/properties/algorithm_params"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"config_id": {"enum": ["q_native", "q_shaped"]}}},
+      "then": {"properties": {"algorithm_params": {"properties": {"alpha": {"const": 0.1}, "epsilon_decay_steps": {"const": 80000}}}}}
+    },
+    {
+      "if": {"properties": {"config_id": {"const": "q_alpha_low"}}},
+      "then": {"properties": {"algorithm_params": {"properties": {"alpha": {"const": 0.05}, "epsilon_decay_steps": {"const": 80000}}}}}
+    },
+    {
+      "if": {"properties": {"config_id": {"const": "q_alpha_high"}}},
+      "then": {"properties": {"algorithm_params": {"properties": {"alpha": {"const": 0.2}, "epsilon_decay_steps": {"const": 80000}}}}}
+    },
+    {
+      "if": {"properties": {"config_id": {"const": "q_epsilon_fast"}}},
+      "then": {"properties": {"algorithm_params": {"properties": {"alpha": {"const": 0.1}, "epsilon_decay_steps": {"const": 40000}}}}}
+    },
+    {
+      "if": {"properties": {"config_id": {"const": "q_epsilon_slow"}}},
+      "then": {"properties": {"algorithm_params": {"properties": {"alpha": {"const": 0.1}, "epsilon_decay_steps": {"const": 100000}}}}}
+    },
+    {
+      "if": {"properties": {"run_kind": {"const": "baseline_evaluation"}}},
+      "then": {
+        "properties": {
+          "algorithm": {"enum": ["random", "lqr"]},
+          "train_steps": {"const": null},
+          "checkpoint_step": {"const": 0},
+          "source_run_id": {"const": null}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"run_kind": {"const": "training"}}},
+      "then": {
+        "properties": {
+          "algorithm": {"enum": ["q_learning", "dqn"]},
+          "formal": {"const": true},
+          "train_steps": {"const": 100000},
+          "checkpoint_step": {"const": null},
+          "source_run_id": {"const": null}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"run_kind": {"const": "periodic_evaluation"}}},
+      "then": {
+        "properties": {
+          "algorithm": {"enum": ["q_learning", "dqn"]},
+          "formal": {"const": true},
+          "train_steps": {"const": 100000},
+          "source_run_id": {"type": "string", "minLength": 1},
+          "checkpoint_step": {"enum": [0, 10000, 20000, 30000, 40000, 50000, 60000, 70000, 80000, 90000, 100000]}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"run_kind": {"const": "blind_evaluation"}}},
+      "then": {
+        "properties": {
+          "algorithm": {"enum": ["q_learning", "dqn"]},
+          "formal": {"const": true},
+          "train_steps": {"const": 100000},
+          "source_run_id": {"type": "string", "minLength": 1},
+          "checkpoint_step": {"const": 100000}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"run_kind": {"const": "smoke_training"}}},
+      "then": {
+        "properties": {
+          "algorithm": {"enum": ["q_learning", "dqn"]},
+          "config_id": {"enum": ["q_shaped", "dqn_shaped"]},
+          "train_seed": {"const": 0},
+          "train_steps": {"const": 2000},
+          "checkpoint_step": {"const": null},
+          "source_run_id": {"const": null}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"run_kind": {"const": "smoke_evaluation"}}},
+      "then": {
+        "properties": {
+          "algorithm": {"enum": ["q_learning", "dqn"]},
+          "config_id": {"enum": ["q_shaped", "dqn_shaped"]},
+          "train_seed": {"const": 0},
+          "train_steps": {"const": 2000},
+          "checkpoint_step": {"const": 2000},
+          "source_run_id": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"run_kind": {"const": "benchmark"}}},
+      "then": {
+        "properties": {
+          "algorithm": {"enum": ["q_learning", "dqn"]},
+          "config_id": {"enum": ["q_shaped", "dqn_shaped"]},
+          "train_seed": {"const": 0},
+          "train_steps": {"const": 10000},
+          "checkpoint_step": {"const": null},
+          "source_run_id": {"const": null}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

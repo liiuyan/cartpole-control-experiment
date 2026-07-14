@@ -1,0 +1,13 @@
+test_dqn_evaluation_preserves_network_optimizer_replay_and_rng (tests.test_evaluation.EvaluationTests.test_dqn_evaluation_preserves_network_optimizer_replay_and_rng) ... ok
+test_duplicate_eval_seeds_are_rejected (tests.test_evaluation.EvaluationTests.test_duplicate_eval_seeds_are_rejected) ... ok
+test_evaluate_controller_uses_no_exploration_or_learning (tests.test_evaluation.EvaluationTests.test_evaluate_controller_uses_no_exploration_or_learning) ... ok
+test_formal_cli_evaluate_rejects_pending_p01 (tests.test_evaluation.EvaluationTests.test_formal_cli_evaluate_rejects_pending_p01) ... ok
+test_q_learning_evaluation_preserves_supplied_controller_state (tests.test_evaluation.EvaluationTests.test_q_learning_evaluation_preserves_supplied_controller_state) ... ok
+test_representative_media_manifest_writes_to_temporary_results (tests.test_evaluation.EvaluationTests.test_representative_media_manifest_writes_to_temporary_results) ... ok
+test_representative_random_trajectory_is_contiguous (tests.test_evaluation.EvaluationTests.test_representative_random_trajectory_is_contiguous) ... ok
+test_smoke_evaluation_writes_csv_and_metadata (tests.test_evaluation.EvaluationTests.test_smoke_evaluation_writes_csv_and_metadata) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.156s
+
+OK

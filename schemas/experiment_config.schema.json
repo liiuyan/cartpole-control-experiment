@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "experiment_config.schema.json",
+  "title": "Trainable experiment matrix entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["config_id", "algorithm", "reward_mode", "algorithm_params"],
+  "properties": {
+    "config_id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+    "algorithm": {"enum": ["q_learning", "dqn"]},
+    "reward_mode": {"enum": ["native", "position_angle"]},
+    "algorithm_params": {"type": "object"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"algorithm": {"const": "q_learning"}}},
+      "then": {"properties": {"algorithm_params": {"$ref": "#/$defs/qLearningParams"}}},
+      "else": {"properties": {"algorithm_params": {"$ref": "#/$defs/dqnParams"}}}
+    }
+  ],
+  "$defs": {
+    "stateOrder": {"const": ["x", "x_dot", "theta", "theta_dot"]},
+    "qLearningParams": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "bins", "bounds", "state_order", "discretization", "q_initialization",
+        "greedy_tie_breaking", "alpha", "gamma", "epsilon_schedule",
+        "epsilon_start", "epsilon_end", "epsilon_decay_steps"
+      ],
+      "properties": {
+        "bins": {"const": [4, 6, 10, 10]},
+        "bounds": {
+          "const": [
+            [-2.4, 2.4],
+            [-3.0, 3.0],
+            [-0.20943951023931953, 0.20943951023931953],
+            [-3.5, 3.5]
+          ]
+        },
+        "state_order": {"$ref": "#/$defs/stateOrder"},
+        "discretization": {"const": "equal_width_clip_floor"},
+        "q_initialization": {"const": "zeros"},
+        "greedy_tie_breaking": {"const": "controller_rng_uniform_among_maxima"},
+        "alpha": {"enum": [0.05, 0.1, 0.2]},
+        "gamma": {"const": 0.99},
+        "epsilon_schedule": {"const": "linear_by_global_step"},
+        "epsilon_start": {"const": 1.0},
+        "epsilon_end": {"const": 0.05},
+        "epsilon_decay_steps": {"enum": [40000, 80000, 100000]}
+      }
+    },
+    "dqnParams": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state_order", "observation_dtype", "observation_normalization",
+        "hidden_sizes", "hidden_activation", "output_activation", "network_initialization",
+        "replay_capacity", "replay_sampling", "batch_size", "optimize_min_replay_size",
+        "train_frequency_steps", "gradient_steps_per_update", "gamma", "learning_rate",
+        "target_tau", "target_update_frequency", "epsilon_schedule", "epsilon_start",
+        "epsilon_end", "epsilon_decay_constant", "greedy_tie_breaking", "optimizer",
+        "optimizer_betas", "optimizer_epsilon", "optimizer_weight_decay", "amsgrad",
+        "loss", "loss_beta", "loss_reduction", "gradient_clip_mode", "gradient_clip_value"
+      ],
+      "properties": {
+        "state_order": {"$ref": "#/$defs/stateOrder"},
+        "observation_dtype": {"const": "float32"},
+        "observation_normalization": {"const": false},
+        "hidden_sizes": {"const": [128, 128]},
+        "hidden_activation": {"const": "ReLU"},
+        "output_activation": {"const": "identity"},
+        "network_initialization": {"const": "torch_nn_linear_default"},
+        "replay_capacity": {"const": 10000},
+        "replay_sampling": {"const": "uniform_without_replacement"},
+        "batch_size": {"const": 128},
+        "optimize_min_replay_size": {"const": 128},
+        "train_frequency_steps": {"const": 1},
+        "gradient_steps_per_update": {"const": 1},
+        "gamma": {"const": 0.99},
+        "learning_rate": {"const": 0.0003},
+        "target_tau": {"const": 0.005},
+        "target_update_frequency": {"const": "every_environment_step"},
+        "epsilon_schedule": {"const": "exponential_by_global_step"},
+        "epsilon_start": {"const": 0.9},
+        "epsilon_end": {"const": 0.01},
+        "epsilon_decay_constant": {"const": 2500},
+        "greedy_tie_breaking": {"const": "lowest_action_index"},
+        "optimizer": {"const": "AdamW"},
+        "optimizer_betas": {"const": [0.9, 0.999]},
+        "optimizer_epsilon": {"const": 1e-08},
+        "optimizer_weight_decay": {"const": 0.01},
+        "amsgrad": {"const": true},
+        "loss": {"const": "SmoothL1Loss"},
+        "loss_beta": {"const": 1.0},
+        "loss_reduction": {"const": "mean"},
+        "gradient_clip_mode": {"const": "value"},
+        "gradient_clip_value": {"const": 100.0}
+      }
+    }
+  }
+}
