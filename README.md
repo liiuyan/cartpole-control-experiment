@@ -15,7 +15,8 @@
 | 最终 RL 盲测 | 4000 行 |
 | 随机/LQR 基线盲测 | 600 行 |
 | T1-T4 汇总表、F1-F8 图表、代表 GIF/轨迹 | 已生成 |
-| 候选 DOCX 报告 | 已生成并完成首次逐页渲染 QA |
+| 最终 DOCX 报告 | 已写入真实仓库 URL 并完成 T12 全页渲染 QA |
+| Public 代码仓库 | <https://github.com/liiuyan/cartpole-control-experiment> |
 
 实验审计报告为 `results/summary/audit_report.json`。当前审计状态为 `passed`，但保留一个数据质量警告：训练记录中有 44 条 `unknown termination_reason`，原始记录未被手工改写，报告中已说明。
 
@@ -46,7 +47,7 @@ python -m cartpole_experiment audit \
   --results-root results
 ```
 
-完整测试日志见 `results/summary/t11_unittest.log`。
+完整 T12 测试日志见 `results/summary/t12_final_unittest.log`。
 
 ## 复现实验
 
@@ -94,13 +95,13 @@ python -m cartpole_experiment summarize \
 
 ## 报告
 
-候选报告文件位于工作区根目录：
+最终报告文件位于工作区根目录：
 
 ```text
 ../任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx
 ```
 
-报告使用 `../任务1实验报告参考模板.docx` 作为骨架。模板原文件不在本仓库内，也未被修改。T11 候选报告已完成 21 页逐页渲染 QA；T12 在写入真实仓库 URL 后必须重新渲染并复核。
+报告使用 `../任务1实验报告参考模板.docx` 作为骨架。模板原文件不在本仓库内，也未被修改。T12 最终报告已写入真实 public 仓库 URL，并完成 21 页逐页渲染 QA。
 
 ## 工程结构
 
@@ -120,4 +121,4 @@ cartpole_experiment/
 - 评价指标只使用原生 `raw_return`、回合长度、成功率和状态指标，不用塑形奖励冒充性能。
 - 训练回合以 `terminated or truncated` 结束，但 Bellman 自举只屏蔽 `terminated`。
 - 不删除失败种子，不挑最好检查点，不手工修改原始 CSV。
-- `audit`、`summarize` 和 `report --draft` 都从已保存结果重建派生产物。
+- `audit`、`summarize` 和 `report --repository-url` 都从已保存结果重建派生产物。

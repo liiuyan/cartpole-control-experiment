@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-07-14T15:39:19.435134Z",
+  "created_at_utc": "2026-07-14T16:05:18.792671Z",
   "figure_count": 8,
   "figures": [
     {
@@ -52,11 +52,11 @@
         },
         {
           "path": "figures/F1_cartpole_schematic.svg",
-          "sha256": "1aafb887fe42a390deb96a7ebb42deb4f1387725a6036bb45ad1d20fe8302d46",
+          "sha256": "94cbbde1af06ca2a2b492d61f4ea2a98af2ec80fb17617e3ab15f89bb323d807",
           "size_bytes": 27002
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     },
     {
       "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
@@ -108,11 +108,11 @@
         },
         {
           "path": "figures/F2_learning_curve_shaped.svg",
-          "sha256": "f2399eff9c8a350b11c087c068a31bf065c40ba0e91bf4da9f35f87872be1c03",
+          "sha256": "9e3c09515e299009d084a8cbb8dcafeafc8916594183fd96b0958a0ff7752629",
           "size_bytes": 45188
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     },
     {
       "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
@@ -164,11 +164,11 @@
         },
         {
           "path": "figures/F3_reward_ablation.svg",
-          "sha256": "9287f14023068690d360952807f4ea8c19cf63e2c97a9090dd93fade6c69f7c1",
+          "sha256": "f94804404e6550eefaa0d92b546b3924f791d49732bc0499b684e4c98124494a",
           "size_bytes": 40724
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     },
     {
       "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
@@ -220,11 +220,11 @@
         },
         {
           "path": "figures/F4_q_alpha_sensitivity.svg",
-          "sha256": "b2fb8a7f89c4bf116ac25854af9190d67133ecf83a26053116a1d5f440c23591",
+          "sha256": "f8545813949ea10e8c3a56f2694a50753fb7086147372e5156383a74abfb9cf5",
           "size_bytes": 56549
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     },
     {
       "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
@@ -276,11 +276,11 @@
         },
         {
           "path": "figures/F5_q_epsilon_sensitivity.svg",
-          "sha256": "2b99cec7c2bf5063b40edb6e31b80cade02dd594a82a2ff1d75c59f3107ae1d7",
+          "sha256": "9a13c40d1e7601ee779a937961069567df5768fe4b726d57592dcfcae39a5315",
           "size_bytes": 59800
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     },
     {
       "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
@@ -332,11 +332,11 @@
         },
         {
           "path": "figures/F6_final_performance.svg",
-          "sha256": "d33431676cd2f20d034a7046051a5bbc37975e5f5f99a4f08008307368486f26",
+          "sha256": "0341b25c12054ee4756b33f8cdb20016c06318c5065a332639a26e7b039ed40a",
           "size_bytes": 41763
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     },
     {
       "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
@@ -388,11 +388,11 @@
         },
         {
           "path": "figures/F7_representative_keyframes.svg",
-          "sha256": "93f1a925a3c608c92cd39b1c9b28c1eacd88b564dd43e2af6bbe11ee2d9b3289",
+          "sha256": "18502cdb9e84dc2181d5fdce78790a2f1d38af98b38d52bce01a55cbfdbc4cad",
           "size_bytes": 178527
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     },
     {
       "command": "python -m cartpole_experiment summarize --matrix configs/experiment_matrix.json --state state/project_state.json --results-root results",
@@ -444,14 +444,14 @@
         },
         {
           "path": "figures/F8_representative_trajectories.svg",
-          "sha256": "1a9fd9f6bded286513ec9a5d3e5cfd2bc9a005f875ba1b2132cd3986622ca7c7",
+          "sha256": "c32ef96b4db663ffdbfb8405d87ac473f21dfaa582c4f9c4bbe791b52f1ad5a7",
           "size_bytes": 182381
         }
       ],
-      "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac"
+      "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd"
     }
   ],
   "raw_input_file_count": 1055,
-  "raw_input_manifest_sha256": "1a18f359059eed3ebb42b98aba87caf4f2f5e41cd7269179df1260aee98ec26d",
+  "raw_input_manifest_sha256": "7631799afa517ed503ca9407142b5b51f7a05d21fa057a7dd6c8d7ee3af68e8d",
   "schema_version": "1.0.0"
 }

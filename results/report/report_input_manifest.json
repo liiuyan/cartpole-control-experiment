@@ -26,7 +26,7 @@
     },
     {
       "path": "evaluations/representative_trajectories.csv",
-      "sha256": "6088ddac9f112f3e079c6cc0b3a139d9b71c7042a8bb3e2e61d0468a604da5b9",
+      "sha256": "db27cd6e10510542e1f9e4dd347d7de3a3601c62153cba25b4ac79cf346176a7",
       "size_bytes": 468899
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "path": "figures/F1_cartpole_schematic.svg",
-      "sha256": "1aafb887fe42a390deb96a7ebb42deb4f1387725a6036bb45ad1d20fe8302d46",
+      "sha256": "94cbbde1af06ca2a2b492d61f4ea2a98af2ec80fb17617e3ab15f89bb323d807",
       "size_bytes": 27002
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "path": "figures/F2_learning_curve_shaped.svg",
-      "sha256": "f2399eff9c8a350b11c087c068a31bf065c40ba0e91bf4da9f35f87872be1c03",
+      "sha256": "9e3c09515e299009d084a8cbb8dcafeafc8916594183fd96b0958a0ff7752629",
       "size_bytes": 45188
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "path": "figures/F3_reward_ablation.svg",
-      "sha256": "9287f14023068690d360952807f4ea8c19cf63e2c97a9090dd93fade6c69f7c1",
+      "sha256": "f94804404e6550eefaa0d92b546b3924f791d49732bc0499b684e4c98124494a",
       "size_bytes": 40724
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "path": "figures/F4_q_alpha_sensitivity.svg",
-      "sha256": "b2fb8a7f89c4bf116ac25854af9190d67133ecf83a26053116a1d5f440c23591",
+      "sha256": "f8545813949ea10e8c3a56f2694a50753fb7086147372e5156383a74abfb9cf5",
       "size_bytes": 56549
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "path": "figures/F5_q_epsilon_sensitivity.svg",
-      "sha256": "2b99cec7c2bf5063b40edb6e31b80cade02dd594a82a2ff1d75c59f3107ae1d7",
+      "sha256": "9a13c40d1e7601ee779a937961069567df5768fe4b726d57592dcfcae39a5315",
       "size_bytes": 59800
     },
     {
@@ -86,7 +86,7 @@
     },
     {
       "path": "figures/F6_final_performance.svg",
-      "sha256": "d33431676cd2f20d034a7046051a5bbc37975e5f5f99a4f08008307368486f26",
+      "sha256": "0341b25c12054ee4756b33f8cdb20016c06318c5065a332639a26e7b039ed40a",
       "size_bytes": 41763
     },
     {
@@ -96,7 +96,7 @@
     },
     {
       "path": "figures/F7_representative_keyframes.svg",
-      "sha256": "93f1a925a3c608c92cd39b1c9b28c1eacd88b564dd43e2af6bbe11ee2d9b3289",
+      "sha256": "18502cdb9e84dc2181d5fdce78790a2f1d38af98b38d52bce01a55cbfdbc4cad",
       "size_bytes": 178527
     },
     {
@@ -106,27 +106,27 @@
     },
     {
       "path": "figures/F8_representative_trajectories.svg",
-      "sha256": "1a9fd9f6bded286513ec9a5d3e5cfd2bc9a005f875ba1b2132cd3986622ca7c7",
+      "sha256": "c32ef96b4db663ffdbfb8405d87ac473f21dfaa582c4f9c4bbe791b52f1ad5a7",
       "size_bytes": 182381
     },
     {
       "path": "media/representative_media_manifest.json",
-      "sha256": "ca4e3b8b59093ff9ff1842aa9811c47fee2c7b0793418288166a4eabfec815b5",
+      "sha256": "2f754d146fa60c6f514e791509a728ecd5e057f48d6ec9851e37b2077b59dc3b",
       "size_bytes": 3588
     },
     {
       "path": "report/numeric_traceability.csv",
-      "sha256": "dcb75e11a953ca26174de9f13d5c85c9661607500ab7f9da62adb743cb5a57db",
+      "sha256": "7f0aa368febd1c689d725da04bfebdf60c22c49c9365cb8b9cffdfd856726df0",
       "size_bytes": 27814
     },
     {
       "path": "report/scoring_coverage.csv",
-      "sha256": "ec513ef8e077e94176065e8c86d3551de75de2d110f3ab694dcd37d403bd5681",
-      "size_bytes": 676
+      "sha256": "5b0e070ca0a767c902c312a49d17eefddd378fd1657ac4aa1e969a9618518dda",
+      "size_bytes": 675
     },
     {
       "path": "summary/audit_report.json",
-      "sha256": "473bcd3872c00e29ba761fb9cd6dd22a2adffd06301b8181892a7f709f4deab4",
+      "sha256": "241812d01ea3ee3ff92c81a2d194f8fa1a71d1d32a6e0d066659916a0ac9492c",
       "size_bytes": 783
     },
     {
@@ -146,7 +146,7 @@
     },
     {
       "path": "summary/figure_manifest.json",
-      "sha256": "6d0d5b08f229c14a0545f26448e15bd5dc0e8af9ca03dda210a17a00563dd532",
+      "sha256": "9a49a5ec85f80e69dd09e9db849e9fd8a6dffa77ee790dc0045b00c398a062c7",
       "size_bytes": 18985
     },
     {
@@ -161,8 +161,8 @@
     },
     {
       "path": "summary/source_manifest_current.json",
-      "sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac",
-      "size_bytes": 9094
+      "sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd",
+      "size_bytes": 9308
     },
     {
       "path": "summary/table_t1_environment_parameters.csv",
@@ -202,23 +202,24 @@
     "title": "任务1实验报告（基于强化学习的倒立摆控制）"
   },
   "notes": [
-    "本 manifest 只准备候选报告输入包；DOCX 生成与逐页渲染由外部 Documents 工作流完成。",
-    "仓库 URL 尚未提供，候选报告不得写示例链接、占位链接或开源完成声明。"
+    "本 manifest 准备最终报告输入包；DOCX 生成与逐页渲染由外部 Documents 工作流完成。",
+    "真实代码仓库 URL 已由 T12 验证并写入最终报告附录：https://github.com/liiuyan/cartpole-control-experiment"
   ],
-  "report_status": "candidate_waiting_p02",
-  "repository_url_status": "not_provided",
+  "report_status": "final_with_b3_inputs_ready",
+  "repository_url": "https://github.com/liiuyan/cartpole-control-experiment",
+  "repository_url_status": "verified_provided",
   "schema_version": "1.0.0",
-  "source_manifest_sha256": "a3870b12c3676fb19f567581ee8fe9bf7861992f8667051cdbf7aefb9529e1ac",
+  "source_manifest_sha256": "0252ee6bf6e96b34c5df8a06b2e11f15ae5166249770ad0b220879dd71cdadfd",
   "traceability_files": [
     {
       "kind": "numeric_traceability",
       "path": "report/numeric_traceability.csv",
-      "sha256": "dcb75e11a953ca26174de9f13d5c85c9661607500ab7f9da62adb743cb5a57db"
+      "sha256": "7f0aa368febd1c689d725da04bfebdf60c22c49c9365cb8b9cffdfd856726df0"
     },
     {
       "kind": "scoring_coverage",
       "path": "report/scoring_coverage.csv",
-      "sha256": "ec513ef8e077e94176065e8c86d3551de75de2d110f3ab694dcd37d403bd5681"
+      "sha256": "5b0e070ca0a767c902c312a49d17eefddd378fd1657ac4aa1e969a9618518dda"
     }
   ]
 }

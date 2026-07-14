@@ -1,6 +1,6 @@
 {
-  "created_at_utc": "2026-07-14T15:38:55.253610Z",
-  "file_count": 53,
+  "created_at_utc": "2026-07-14T16:03:41.455034Z",
+  "file_count": 55,
   "files": [
     {
       "path": ".gitignore",
@@ -19,8 +19,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "da629c5e07bf26808985129edc8600632d055a1c5b54b44b7cd8eebd401262dd",
-      "size_bytes": 5156
+      "sha256": "a9ffce3daa8558ab353946869772ced7fcf34099962935768d3c84cab4129ddd",
+      "size_bytes": 5248
     },
     {
       "path": "TASKS.md",
@@ -149,8 +149,8 @@
     },
     {
       "path": "src/cartpole_experiment/cli.py",
-      "sha256": "b6adb288d84b0eedb672c5d147a779c1910a7d61f1d265b2a753b29d7bfa1679",
-      "size_bytes": 9790
+      "sha256": "03be9f7da17639c53418d3ab935b5651a1089a395e1f24f61dbc663cc4e44225",
+      "size_bytes": 10789
     },
     {
       "path": "src/cartpole_experiment/contracts.py",
@@ -189,8 +189,8 @@
     },
     {
       "path": "src/cartpole_experiment/reporting.py",
-      "sha256": "665ad1d96b9fe530b5f6039151993769ce8738f4f13a6750574bfb869c6c9c6c",
-      "size_bytes": 13433
+      "sha256": "b05df81976db7570a1572bc8b185945c775284075a40ee8e356413469ea0ac74",
+      "size_bytes": 16229
     },
     {
       "path": "src/cartpole_experiment/rewards.py",
@@ -201,6 +201,16 @@
       "path": "src/cartpole_experiment/runner.py",
       "sha256": "a47d742f10d68db4b68d3cd65a4f26280fb69dbc9f57563d19fc98221b1b4985",
       "size_bytes": 32298
+    },
+    {
+      "path": "state/README.md",
+      "sha256": "824dc19c5e23ef91a8c0dbf63a5ed96dbbb36af93ccabace675e027f541f9d11",
+      "size_bytes": 792
+    },
+    {
+      "path": "state/project_state.json",
+      "sha256": "1fde7b8a048b659bd0a63368e79c994d83a1d81b62b91716c59783377ba0d53a",
+      "size_bytes": 4557
     },
     {
       "path": "tests/README.md",
@@ -249,8 +259,8 @@
     },
     {
       "path": "tests/test_reporting.py",
-      "sha256": "fa6e460d2cbc8a1bfe2d3270c3121b1a3646f3db37a803532ac842a801e94fbe",
-      "size_bytes": 6104
+      "sha256": "2d44a1f245444ffdc0247db553e1ec0eabc8f812aaea811f9bbc94b6f4601b33",
+      "size_bytes": 7604
     },
     {
       "path": "tests/test_rewards_and_io.py",
@@ -264,10 +274,8 @@
     },
     {
       "path": "tests/test_schema_validation.py",
-      "sha256": "7af1d72016cb8de0d07c8607687bbe1896b97a7f607440744ab5b83df661d3ee",
-      "size_bytes": 9491
+      "sha256": "eeaf3c6b4502828383169ef44d43f0e625d06a98a153567cd6a2f9f043af48c8",
+      "size_bytes": 9717
     }
-  ],
-  "purpose": "T12 pre-publication current implementation source manifest.",
-  "schema_version": "1.0.0"
+  ]
 }

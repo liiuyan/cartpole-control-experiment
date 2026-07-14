@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "created_at_utc": "2026-07-14T16:10:28.939579Z",
+  "docx_path": "/Users/lihouyan/Documents/AI赋能自动控制原理/任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx",
+  "docx_sha256": "8abc4e45269c473d75af88f8da59c4203c8839951eee83d6458a280973898583",
+  "render_dir": "results/report/t12_final_render",
+  "renderer": "documents/render_docx.py with LibreOffice soffice",
+  "page_count": 21,
+  "target_page_range": [
+    18,
+    24
+  ],
+  "page_count_check": true,
+  "blank_page_check": true,
+  "pdf_path": "results/report/t12_final_render/任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.pdf",
+  "pdf_sha256": "bcec3af4daa418daa537395197cd00ab82c512bf456743cd73fd81ca5df46082",
+  "contact_sheet": "results/report/t12_final_contact_sheet.png",
+  "page_records": [
+    {
+      "page": 1,
+      "path": "results/report/t12_final_render/page-1.png",
+      "sha256": "53978e515ae54c9e176ec5b909a7e1e696a1c1e95ee1201f0ec870cfa47a6a04",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.03416,
+      "blank_check": true
+    },
+    {
+      "page": 2,
+      "path": "results/report/t12_final_render/page-2.png",
+      "sha256": "2b46e598edbd83e589d6f5c44226844f2e28b58152c41660d59ab7c79fe2520d",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.028726,
+      "blank_check": true
+    },
+    {
+      "page": 3,
+      "path": "results/report/t12_final_render/page-3.png",
+      "sha256": "613abd058dbfecd3e61edd4abf00d3fe2e05c8409e0e13af8b68d924653def72",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.032537,
+      "blank_check": true
+    },
+    {
+      "page": 4,
+      "path": "results/report/t12_final_render/page-4.png",
+      "sha256": "e767ee30dd61c7925ea8ccefa20f37fe14e5da043a13ed6827a3100a03edea53",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.004653,
+      "blank_check": true
+    },
+    {
+      "page": 5,
+      "path": "results/report/t12_final_render/page-5.png",
+      "sha256": "56589bd545925ba45913efb13030194f0e51e972b254e07fbe60a7c19d57a470",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.029861,
+      "blank_check": true
+    },
+    {
+      "page": 6,
+      "path": "results/report/t12_final_render/page-6.png",
+      "sha256": "dcd5d02fcfeafba7d309bdd2e6e13851cee604b77832127c5118559e19c2609c",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.031687,
+      "blank_check": true
+    },
+    {
+      "page": 7,
+      "path": "results/report/t12_final_render/page-7.png",
+      "sha256": "aba72efe00f33583c7d5c0212ec61ab8163f267c74d43a8a474e2ad110adfa4c",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.027192,
+      "blank_check": true
+    },
+    {
+      "page": 8,
+      "path": "results/report/t12_final_render/page-8.png",
+      "sha256": "22435d314c4a9f3bc29b5ba30bc0177275d581a5de2882d917654998723c95b7",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.032702,
+      "blank_check": true
+    },
+    {
+      "page": 9,
+      "path": "results/report/t12_final_render/page-9.png",
+      "sha256": "c126f4f1e956623b4f935af53b1fb7a1c893376d0a742b1828070d6f199060e7",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.054348,
+      "blank_check": true
+    },
+    {
+      "page": 10,
+      "path": "results/report/t12_final_render/page-10.png",
+      "sha256": "a43649b9f367a9608b5cd281adf83aede8f6c817f1eb2fe32225acfa380458e0",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.104796,
+      "blank_check": true
+    },
+    {
+      "page": 11,
+      "path": "results/report/t12_final_render/page-11.png",
+      "sha256": "449ab81e12cc492db5fa8e00d9d578f569bfccc10ef1e3170a6b6d7c3e7b4c92",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.081108,
+      "blank_check": true
+    },
+    {
+      "page": 12,
+      "path": "results/report/t12_final_render/page-12.png",
+      "sha256": "74d5233874a51305b3168892e78ba649dce5dcb550ecf27791e6eab846d355e2",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.018134,
+      "blank_check": true
+    },
+    {
+      "page": 13,
+      "path": "results/report/t12_final_render/page-13.png",
+      "sha256": "2f918f445b2a19442a8ee86c5f09cd15a03caf5f0087383e6d8f82de28c49667",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.091784,
+      "blank_check": true
+    },
+    {
+      "page": 14,
+      "path": "results/report/t12_final_render/page-14.png",
+      "sha256": "cacaba47efa08f2854131e6d5d9e9d7c0ec92102f8f78e9068753ad08ae57cdc",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.028822,
+      "blank_check": true
+    },
+    {
+      "page": 15,
+      "path": "results/report/t12_final_render/page-15.png",
+      "sha256": "b7f5bb1d9a90f2ee44e317d0044a31873f4bff24e8881f4681c9825c4a3879f8",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.033403,
+      "blank_check": true
+    },
+    {
+      "page": 16,
+      "path": "results/report/t12_final_render/page-16.png",
+      "sha256": "f8cf1819a1d3cf7560b44fba656227b3cadd08d69d1c5d421e9b3c08f029d7c0",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.022842,
+      "blank_check": true
+    },
+    {
+      "page": 17,
+      "path": "results/report/t12_final_render/page-17.png",
+      "sha256": "73df6306b318fe11073b70f724ec3fa59b8c33eef41063d133a080c12b6c0fd0",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.026104,
+      "blank_check": true
+    },
+    {
+      "page": 18,
+      "path": "results/report/t12_final_render/page-18.png",
+      "sha256": "f963ba421080210cf08c5530722f6345409abe1f0c11e50de2fd509529a48d9c",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.030324,
+      "blank_check": true
+    },
+    {
+      "page": 19,
+      "path": "results/report/t12_final_render/page-19.png",
+      "sha256": "317f15252b388c62ec86a4d2eb19c1952a505e4d8aaecff2d60ef9a9245c7791",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.031698,
+      "blank_check": true
+    },
+    {
+      "page": 20,
+      "path": "results/report/t12_final_render/page-20.png",
+      "sha256": "213a6e436513ea8ade3b1d846b6abcfb82b476bdee7f1cd0c526fff3f593ed13",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.036487,
+      "blank_check": true
+    },
+    {
+      "page": 21,
+      "path": "results/report/t12_final_render/page-21.png",
+      "sha256": "a7d40284157482164533ec0ac439ff71ed9440fefe35b48aeedc79800a1cb164",
+      "width": 1414,
+      "height": 2000,
+      "nonwhite_ratio": 0.033279,
+      "blank_check": true
+    }
+  ],
+  "manual_visual_inspection": "passed",
+  "manual_visual_inspection_at_utc": "2026-07-14T16:10:28.942345Z",
+  "manual_visual_checks": [
+    "Contact sheet pages 1-21 inspected; no blank pages, obvious clipping, overlap, or missing glyphs observed.",
+    "Page 4 is intentionally sparse formula text and contains visible content.",
+    "Page 18 contains verified repository URL and final R1 scoring status without clipping.",
+    "Page 19 contains B3 covered row with verified repository URL/commit evidence without clipping."
+  ],
+  "overall_status": "passed",
+  "notes": [
+    "Page 4 is sparse formula text and passes nonblank check at threshold 0.003."
+  ]
+}

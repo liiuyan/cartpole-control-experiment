@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import json
 from pathlib import Path
+from urllib.parse import urlparse
 from typing import Any, Mapping, Sequence
 
 from .errors import ContractValidationError, FrameworkOnlyError
@@ -29,8 +30,19 @@ REQUIRED_SUMMARY_FILES = (
 REQUIRED_FIGURE_IDS = tuple(f"F{index}" for index in range(1, 9))
 
 
-def prepare_report_inputs(metadata_path: str | Path, results_root: str | Path) -> Path:
+def prepare_report_inputs(
+    metadata_path: str | Path,
+    results_root: str | Path,
+    *,
+    repository_url: str | None = None,
+    without_b3: bool = False,
+) -> Path:
     """生成可追溯的报告输入 manifest；不负责训练或凭空编写结论。"""
+
+    if repository_url and without_b3:
+        raise ContractValidationError("repository_url 与 without_b3 不能同时使用")
+    if repository_url is not None:
+        _validate_repository_url(repository_url)
 
     metadata_path = Path(metadata_path)
     root = Path(results_root)
@@ -49,13 +61,40 @@ def prepare_report_inputs(metadata_path: str | Path, results_root: str | Path) -
     numeric_path = report_dir / "numeric_traceability.csv"
     scoring_path = report_dir / "scoring_coverage.csv"
     atomic_write_csv_records(numeric_path, _numeric_traceability_rows(root), overwrite=True)
-    atomic_write_csv_records(scoring_path, _scoring_coverage_rows(), overwrite=True)
+    atomic_write_csv_records(
+        scoring_path,
+        _scoring_coverage_rows(repository_url=repository_url, without_b3=without_b3),
+        overwrite=True,
+    )
     required_files.extend([numeric_path, scoring_path])
+
+    if repository_url:
+        report_status = "final_with_b3_inputs_ready"
+        repository_url_status = "verified_provided"
+        notes = [
+            "本 manifest 准备最终报告输入包；DOCX 生成与逐页渲染由外部 Documents 工作流完成。",
+            f"真实代码仓库 URL 已由 T12 验证并写入最终报告附录：{repository_url}",
+        ]
+    elif without_b3:
+        report_status = "final_without_b3_inputs_ready"
+        repository_url_status = "waived_by_user"
+        notes = [
+            "本 manifest 准备用户明确放弃 B3 后的最终报告输入包；DOCX 生成与逐页渲染由外部 Documents 工作流完成。",
+            "用户已明确放弃代码开源加分；最终报告不得包含示例链接、占位链接或开源完成声明。",
+        ]
+    else:
+        report_status = "candidate_waiting_p02"
+        repository_url_status = "not_provided"
+        notes = [
+            "本 manifest 只准备候选报告输入包；DOCX 生成与逐页渲染由外部 Documents 工作流完成。",
+            "仓库 URL 尚未提供，候选报告不得写示例链接、占位链接或开源完成声明。",
+        ]
 
     manifest = {
         "schema_version": "1.0.0",
-        "report_status": "candidate_waiting_p02",
-        "repository_url_status": "not_provided",
+        "report_status": report_status,
+        "repository_url_status": repository_url_status,
+        "repository_url": repository_url,
         "metadata": {
             "title": metadata["title"],
             "student_name": metadata["student_name"],
@@ -79,10 +118,7 @@ def prepare_report_inputs(metadata_path: str | Path, results_root: str | Path) -
             {"path": _relative_to_results_or_cwd(path, root), "sha256": sha256_file(path), "size_bytes": path.stat().st_size}
             for path in sorted(set(required_files), key=lambda item: item.as_posix())
         ],
-        "notes": [
-            "本 manifest 只准备候选报告输入包；DOCX 生成与逐页渲染由外部 Documents 工作流完成。",
-            "仓库 URL 尚未提供，候选报告不得写示例链接、占位链接或开源完成声明。",
-        ],
+        "notes": notes,
     }
     output = report_dir / "report_input_manifest.json"
     atomic_write_json(output, manifest, overwrite=True)
@@ -274,9 +310,49 @@ def _trace_row(section: str, category: str, claim_key: str, value: Any, unit: st
     }
 
 
-def _scoring_coverage_rows() -> Sequence[Mapping[str, Any]]:
+def _validate_repository_url(repository_url: str) -> None:
+    parsed = urlparse(repository_url)
+    if parsed.scheme != "https" or not parsed.netloc or not parsed.path.strip("/"):
+        raise ContractValidationError("repository_url 必须是真实 https 仓库 URL")
+    lowered = repository_url.lower()
+    forbidden = ("example.com", "yourname", "待填写", "real_url")
+    if any(token in lowered for token in forbidden):
+        raise ContractValidationError("repository_url 不能是示例、占位或规范参数名")
+
+
+def _scoring_coverage_rows(
+    *,
+    repository_url: str | None = None,
+    without_b3: bool = False,
+) -> Sequence[Mapping[str, Any]]:
+    if repository_url and without_b3:
+        raise ContractValidationError("repository_url 与 without_b3 不能同时使用")
+    if repository_url:
+        r1_status = "final_evidence_ready"
+        b3 = {
+            "id": "B3",
+            "item": "代码开源",
+            "status": "covered",
+            "evidence": f"Verified public repository URL: {repository_url}",
+        }
+    elif without_b3:
+        r1_status = "final_evidence_ready_without_b3"
+        b3 = {
+            "id": "B3",
+            "item": "代码开源",
+            "status": "waived",
+            "evidence": "User explicitly waived B3; final report must not claim code-open-source credit",
+        }
+    else:
+        r1_status = "candidate_evidence_ready"
+        b3 = {
+            "id": "B3",
+            "item": "代码开源",
+            "status": "waiting_p02",
+            "evidence": "No repository URL provided; candidate report must not claim B3",
+        }
     return [
-        {"id": "R1", "item": "格式规范", "status": "candidate_evidence_ready", "evidence": "report_input_manifest + candidate DOCX QA; final QA waits for T12"},
+        {"id": "R1", "item": "格式规范", "status": r1_status, "evidence": "report_input_manifest + DOCX full-page render QA"},
         {"id": "R2", "item": "环境与空间", "status": "covered", "evidence": "T1, F1, smoke/unit tests"},
         {"id": "R3", "item": "奖励函数", "status": "covered", "evidence": "reward source, unit tests, F3 native/shaped ablation"},
         {"id": "R4", "item": "训练可视化", "status": "covered", "evidence": "F2, F3, periodic summaries"},
@@ -284,7 +360,7 @@ def _scoring_coverage_rows() -> Sequence[Mapping[str, Any]]:
         {"id": "R6", "item": "训练前后", "status": "covered", "evidence": "F6, F7, F8, blind summaries, media manifest"},
         {"id": "B1", "item": "多 RL 算法", "status": "covered", "evidence": "q_shaped vs dqn_shaped in F2/F6/T4/AULC"},
         {"id": "B2", "item": "传统控制", "status": "covered", "evidence": "LQR diagnostics/tests and T4/F6/F7/F8"},
-        {"id": "B3", "item": "代码开源", "status": "waiting_p02", "evidence": "No repository URL provided; candidate report must not claim B3"},
+        b3,
     ]
 
 

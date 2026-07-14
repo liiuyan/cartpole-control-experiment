@@ -47,6 +47,29 @@ class ReportingInputTests(unittest.TestCase):
             "waiting_p02",
         )
 
+    def test_prepare_report_inputs_accepts_verified_repository_url(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            project = Path(tmpdir) / "cartpole_experiment"
+            workspace = project.parent
+            results = project / "results"
+            for name in ("configs", "results/summary", "results/figures", "results/media", "results/evaluations"):
+                (project / name).mkdir(parents=True, exist_ok=True)
+            (workspace / "任务1实验报告参考模板.docx").write_bytes(b"template")
+            metadata_path = project / "configs/report_metadata.json"
+            metadata_path.write_text(json.dumps(_metadata(), ensure_ascii=False), encoding="utf-8")
+            _write_required_results(results)
+
+            url = "https://github.com/liiuyan/cartpole-control-experiment"
+            manifest_path = prepare_report_inputs(metadata_path, results, repository_url=url)
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            with (results / "report/scoring_coverage.csv").open(encoding="utf-8", newline="") as handle:
+                scoring_rows = list(csv.DictReader(handle))
+
+        self.assertEqual(manifest["report_status"], "final_with_b3_inputs_ready")
+        self.assertEqual(manifest["repository_url_status"], "verified_provided")
+        self.assertEqual(manifest["repository_url"], url)
+        self.assertEqual(next(row for row in scoring_rows if row["id"] == "B3")["status"], "covered")
+
 
 def _metadata() -> dict[str, object]:
     return {

@@ -1,5 +1,5 @@
 {
-  "created_at_utc": "2026-07-14T15:38:59.683273Z",
+  "created_at_utc": "2026-07-14T16:04:59.952048Z",
   "matrix_sha256": "f0828ba0b1a3cbfb8e5231cdf29d7779196d6d835721f09301b54b8465016efb",
   "media_files": [
     {
@@ -82,7 +82,7 @@
       "algorithm": "q_learning",
       "checkpoint_step": 100000,
       "config_id": "q_shaped",
-      "run_id": "20260714T153859586138Z_q_shaped_seed-0_step-100000_representative",
+      "run_id": "20260714T160459861189Z_q_shaped_seed-0_step-100000_representative",
       "source_run_id": "20260713T142101305442Z_q_shaped_seed-0",
       "train_seed": 0,
       "trajectory_steps": 500
@@ -91,7 +91,7 @@
       "algorithm": "dqn",
       "checkpoint_step": 100000,
       "config_id": "dqn_shaped",
-      "run_id": "20260714T153859622752Z_dqn_shaped_seed-0_step-100000_representative",
+      "run_id": "20260714T160459894009Z_dqn_shaped_seed-0_step-100000_representative",
       "source_run_id": "20260713T142916702757Z_dqn_shaped_seed-0",
       "train_seed": 0,
       "trajectory_steps": 500
@@ -100,7 +100,7 @@
       "algorithm": "random",
       "checkpoint_step": 0,
       "config_id": "random_baseline",
-      "run_id": "20260714T153859650808Z_random_baseline_seed-0_step-000000_representative",
+      "run_id": "20260714T160459920547Z_random_baseline_seed-0_step-000000_representative",
       "source_run_id": null,
       "train_seed": 0,
       "trajectory_steps": 19
@@ -109,12 +109,12 @@
       "algorithm": "lqr",
       "checkpoint_step": 0,
       "config_id": "quantized_lqr",
-      "run_id": "20260714T153859651350Z_quantized_lqr_seed-none_step-000000_representative",
+      "run_id": "20260714T160459921024Z_quantized_lqr_seed-none_step-000000_representative",
       "source_run_id": null,
       "train_seed": null,
       "trajectory_steps": 500
     }
   ],
   "trajectory_csv": "evaluations/representative_trajectories.csv",
-  "updated_at_utc": "2026-07-14T15:39:17.767807Z"
+  "updated_at_utc": "2026-07-14T16:05:17.107425Z"
 }

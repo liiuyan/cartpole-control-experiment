@@ -172,10 +172,15 @@ def main(argv: Sequence[str] | None = None) -> int:
 
         _require_p01_approved(args.state)
         if args.repository_url:
-            raise ContractValidationError("repository URL 属于 T12；请先完成 T11 候选稿与 P02 验证")
+            _require_p02_approved(args.state, args.repository_url)
         if args.without_b3:
-            raise ContractValidationError("without-b3 属于 T12；必须由用户明确放弃 B3 并更新 P02 后再执行")
-        output = prepare_report_inputs(args.metadata, args.results_root)
+            _require_p02_waived(args.state)
+        output = prepare_report_inputs(
+            args.metadata,
+            args.results_root,
+            repository_url=args.repository_url,
+            without_b3=args.without_b3,
+        )
         print(f"报告输入包已生成：{output}")
         return 0
     raise FrameworkOnlyError(
@@ -213,3 +218,21 @@ def _validate_state_file(state_path: Path) -> None:
     state = json.loads(state_path.read_text(encoding="utf-8"))
     if state.get("schema_version") != "1.0.0" or "phase" not in state:
         raise ContractValidationError("项目状态缺少受支持的 schema_version 或 phase")
+
+
+def _require_p02_approved(state_path: Path, repository_url: str) -> None:
+    state = json.loads(state_path.read_text(encoding="utf-8"))
+    p02 = state.get("p02_repository", {})
+    if state.get("phase") != "complete" or p02.get("status") != "approved":
+        raise ContractValidationError("P02 仓库门禁尚未批准，拒绝生成含开源声明的最终报告输入包")
+    if p02.get("repository_url") != repository_url:
+        raise ContractValidationError("命令行 repository URL 与 P02 批准记录不一致")
+    if not p02.get("repository_commit"):
+        raise ContractValidationError("P02 批准记录缺少 repository_commit")
+
+
+def _require_p02_waived(state_path: Path) -> None:
+    state = json.loads(state_path.read_text(encoding="utf-8"))
+    p02 = state.get("p02_repository", {})
+    if state.get("phase") != "complete_without_b3" or p02.get("status") != "waived":
+        raise ContractValidationError("without-b3 只允许在用户明确放弃 B3 且 P02=waived 后执行")

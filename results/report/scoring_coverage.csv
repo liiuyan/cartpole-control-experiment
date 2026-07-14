@@ -1,5 +1,5 @@
 id,item,status,evidence
-R1,格式规范,candidate_evidence_ready,report_input_manifest + candidate DOCX QA; final QA waits for T12
+R1,格式规范,final_evidence_ready,report_input_manifest + DOCX full-page render QA
 R2,环境与空间,covered,"T1, F1, smoke/unit tests"
 R3,奖励函数,covered,"reward source, unit tests, F3 native/shaped ablation"
 R4,训练可视化,covered,"F2, F3, periodic summaries"
@@ -7,4 +7,4 @@ R5,参数作用,covered,"F4 alpha, F5 epsilon, T3 matrix"
 R6,训练前后,covered,"F6, F7, F8, blind summaries, media manifest"
 B1,多 RL 算法,covered,q_shaped vs dqn_shaped in F2/F6/T4/AULC
 B2,传统控制,covered,LQR diagnostics/tests and T4/F6/F7/F8
-B3,代码开源,waiting_p02,No repository URL provided; candidate report must not claim B3
+B3,代码开源,covered,Verified public repository URL: https://github.com/liiuyan/cartpole-control-experiment

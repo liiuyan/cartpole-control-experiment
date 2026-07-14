@@ -119,6 +119,13 @@ class Draft202012SchemaTests(unittest.TestCase):
     def test_project_state_gate_consistency_is_enforced(self) -> None:
         payload = json.loads((PROJECT_ROOT / "state/project_state.json").read_text(encoding="utf-8"))
         payload["phase"] = "complete"
+        payload["p02_repository"] = {
+            "status": "pending",
+            "repository_url": None,
+            "repository_commit": None,
+            "approved_by": None,
+            "approved_at_utc": None,
+        }
         self.assert_invalid("project_state.schema.json", payload)
 
 

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/project_state.schema.json",
-  "last_updated_at_utc": "2026-07-14T12:07:05.428945Z",
+  "last_updated_at_utc": "2026-07-14T15:46:40.738130Z",
   "notes": [
     "T00 passed: source inventory written to results/summary/source_inventory.json; G0 JSON, unittest, CLI config/state checks passed. P01/P02 remain pending.",
     "T01 passed: isolated venv /tmp/cartpole-24013443-venv created; exact runtime dependencies installed; CartPole-v1 environment adapter and tests added; evidence in results/summary/t01_*. P01/P02 remain pending.",
@@ -15,7 +15,8 @@
     "P01 approved: host=local, benchmark_summary=results/summary/benchmark_local.json, approved_by=李厚言.",
     "T09 passed: formal local matrix completed with 40 training runs, 440 fixed checkpoints, 8800 periodic evaluation rows, 4000 RL blind rows, 500 random baseline rows, and 100 LQR rows; total audit passed and file manifest generated in results/summary/t09_*. P02 remains pending.",
     "T10 passed: audit_report, T1-T4 summary CSV, F1-F8 PNG/SVG figures, representative media, figure manifest, source manifest, and visual artifact checks generated from real formal results; full unittest passed. Evidence in results/summary/t10_*. P02 remains pending.",
-    "T11 passed: no-repository-URL candidate DOCX generated at workspace root, report input manifest, numeric traceability table, scoring coverage table, and first-pass full-page render QA completed; DOCX has 21 pages and remains waiting for P02. Evidence in results/report/ and results/summary/t11_*. P02 remains pending."
+    "T11 passed: no-repository-URL candidate DOCX generated at workspace root, report input manifest, numeric traceability table, scoring coverage table, and first-pass full-page render QA completed; DOCX has 21 pages and remains waiting for P02. Evidence in results/report/ and results/summary/t11_*. P02 remains pending.",
+    "T12 passed: public GitHub repository https://github.com/liiuyan/cartpole-control-experiment created and verified; remote main commit ef83bb986c9e6702a44918d6e90c4dbbc74d9d54 matched local HEAD at verification time. Final report inputs and DOCX require refreshed T12 QA evidence."
   ],
   "p01_execution_host": {
     "approved_at_utc": "2026-07-13T14:20:10.522826Z",
@@ -26,13 +27,13 @@
     "status": "approved"
   },
   "p02_repository": {
-    "approved_at_utc": null,
-    "approved_by": null,
-    "repository_commit": null,
-    "repository_url": null,
-    "status": "pending"
+    "approved_at_utc": "2026-07-14T15:46:40.738130Z",
+    "approved_by": "李厚言",
+    "repository_commit": "ef83bb986c9e6702a44918d6e90c4dbbc74d9d54",
+    "repository_url": "https://github.com/liiuyan/cartpole-control-experiment",
+    "status": "approved"
   },
-  "phase": "report_candidate_ready",
+  "phase": "complete",
   "protocol_revision": "1.0.0",
   "schema_version": "1.0.0"
 }
