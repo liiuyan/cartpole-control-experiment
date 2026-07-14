@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
-  "created_at_utc": "2026-07-14T16:10:28.939579Z",
+  "created_at_utc": "2026-07-14T16:32:05.096861Z",
   "docx_path": "/Users/lihouyan/Documents/AI赋能自动控制原理/任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.docx",
-  "docx_sha256": "8abc4e45269c473d75af88f8da59c4203c8839951eee83d6458a280973898583",
+  "docx_sha256": "4426ae721048fc81bf42a807ede5bbee4508631cab33c396d3d4e534861c0b0a",
   "render_dir": "results/report/t12_final_render",
   "renderer": "documents/render_docx.py with LibreOffice soffice",
   "page_count": 21,
@@ -13,7 +13,7 @@
   "page_count_check": true,
   "blank_page_check": true,
   "pdf_path": "results/report/t12_final_render/任务1实验报告_基于强化学习的倒立摆控制_李厚言_24013443.pdf",
-  "pdf_sha256": "bcec3af4daa418daa537395197cd00ab82c512bf456743cd73fd81ca5df46082",
+  "pdf_sha256": "6fc4ad633fffecbbc1fb0289bbb23904af44223188647304a222303c628a6503",
   "contact_sheet": "results/report/t12_final_contact_sheet.png",
   "page_records": [
     {
@@ -172,10 +172,10 @@
     {
       "page": 18,
       "path": "results/report/t12_final_render/page-18.png",
-      "sha256": "f963ba421080210cf08c5530722f6345409abe1f0c11e50de2fd509529a48d9c",
+      "sha256": "37c818c6b6cdbcf43808591900df3f391b17096c6c9e93027ac41f405ac6b076",
       "width": 1414,
       "height": 2000,
-      "nonwhite_ratio": 0.030324,
+      "nonwhite_ratio": 0.03122,
       "blank_check": true
     },
     {
@@ -207,7 +207,7 @@
     }
   ],
   "manual_visual_inspection": "passed",
-  "manual_visual_inspection_at_utc": "2026-07-14T16:10:28.942345Z",
+  "manual_visual_inspection_at_utc": "2026-07-14T16:32:05.099715Z",
   "manual_visual_checks": [
     "Contact sheet pages 1-21 inspected; no blank pages, obvious clipping, overlap, or missing glyphs observed.",
     "Page 4 is intentionally sparse formula text and contains visible content.",

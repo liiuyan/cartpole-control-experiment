@@ -3,6 +3,7 @@
   "url_present": true,
   "commit_present": true,
   "source_manifest_hash_present": true,
+  "verified_wording_present": true,
   "final_r1_present": true,
   "b3_covered_present": true,
   "forbidden_absent": true,
@@ -10,6 +11,6 @@
   "table_count": 8,
   "required_tables_present": true,
   "url_hyperlink_relationship": true,
-  "docx_sha256": "8abc4e45269c473d75af88f8da59c4203c8839951eee83d6458a280973898583"
+  "docx_sha256": "4426ae721048fc81bf42a807ede5bbee4508631cab33c396d3d4e534861c0b0a"
 }
 T12_FINAL_CONTENT_QA_OK
